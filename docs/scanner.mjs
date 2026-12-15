@@ -1,11 +1,13 @@
 // Browser port of fundingarb/ (venues.py, models.py, analysis.py).
 // tests/test_site_parity.py checks that both give the same results.
-// MEXC is missing here because its API does not allow browser requests.
+// Seven exchanges are missing here because their APIs do not allow browser requests:
+// MEXC, KuCoin, HTX, Aster, Extended, Backpack and Phemex. The Python version has them.
 
 export const HOURS_PER_YEAR = 8760;
 
 export const TAKER_FEES = {
   binance: 0.0004, bybit: 0.00055, gate: 0.0005, bitget: 0.0006, hyperliquid: 0.00035, paradex: 0,
+  dydx: 0.0005, lighter: 0, pacifica: 0.0004, orderly: 0.0003, blofin: 0.0006,
 };
 
 export const PAIRS = [
@@ -19,11 +21,11 @@ const HL_VENUES = { HlPerp: "hyperliquid", BinPerp: "binance", BybitPerp: "bybit
 export function normalizeSymbol(raw) {
   let s = raw.trim();
   if (/^k[A-Z]/.test(s)) s = s.slice(1);
-  s = s.toUpperCase().replaceAll("_", "");
+  s = s.toUpperCase().replace(/[_-]/g, "").replace(/^1000+(?=[A-Z])/, "");
   for (const quote of ["USDT", "USDC", "USD"]) {
-    if (s.endsWith(quote) && s.length > quote.length) return s.slice(0, -quote.length);
+    if (s.endsWith(quote) && s.length > quote.length) { s = s.slice(0, -quote.length); break; }
   }
-  return s;
+  return s === "XBT" ? "BTC" : s;
 }
 
 const quote = (venue, symbol, rate, hours) => ({
@@ -48,24 +50,60 @@ export const PARSERS = {
     data.data
       .filter((i) => i.fundingRate && i.fundingRateInterval)
       .map((i) => quote("bitget", i.symbol, i.fundingRate, i.fundingRateInterval)),
+  dydx: (data) =>
+    Object.values(data.markets)
+      .filter((m) => m.status === "ACTIVE" && m.nextFundingRate)
+      .map((m) => quote("dydx", m.ticker, m.nextFundingRate, 1)),
+  // Pays hourly but quotes this rate over 8 hours, and repeats other exchanges' rates.
+  lighter: (data) =>
+    data.funding_rates
+      .filter((f) => f.exchange === "lighter")
+      .map((f) => quote("lighter", f.symbol, f.rate, 8)),
+  pacifica: (data) =>
+    data.data
+      .filter((m) => m.instrument_type === "perpetual" && m.next_funding_rate)
+      .map((m) => quote("pacifica", m.symbol, m.next_funding_rate, 1)),
+  orderly: (funding, info) => {
+    const hours = new Map(info.data.rows
+      .filter((m) => m.status === "ACTIVE" && m.funding_period).map((m) => [m.symbol, m.funding_period]));
+    return funding.data.rows
+      .filter((f) => f.est_funding_rate != null && hours.has(f.symbol))
+      .map((f) => quote("orderly", f.symbol.replace(/^PERP_/, ""), f.est_funding_rate, hours.get(f.symbol)));
+  },
+  blofin: (data) =>
+    data.data
+      .filter((i) => i.instId.endsWith("-USDT") && i.fundingRate && i.fundingInterval && i.fundingIntervalUnit === "hour")
+      .map((i) => quote("blofin", i.instId, i.fundingRate, i.fundingInterval)),
 };
 
+// Responses are passed to the parser in this order.
 const REQUESTS = {
-  hyperliquid: ["https://api.hyperliquid.xyz/info", {
-    method: "POST", headers: { "Content-Type": "application/json" }, body: '{"type":"predictedFundings"}',
-  }],
+  hyperliquid: ["https://api.hyperliquid.xyz/info"],
   paradex: ["https://api.prod.paradex.trade/v1/markets/summary?market=ALL"],
   gate: ["https://api.gateio.ws/api/v4/futures/usdt/contracts"],
   bitget: ["https://api.bitget.com/api/v2/mix/market/current-fund-rate?productType=USDT-FUTURES"],
+  dydx: ["https://indexer.dydx.trade/v4/perpetualMarkets"],
+  lighter: ["https://mainnet.zklighter.elliot.ai/api/v1/funding-rates"],
+  pacifica: ["https://api.pacifica.fi/api/v1/info"],
+  orderly: ["https://api-evm.orderly.org/v1/public/funding_rates", "https://api-evm.orderly.org/v1/public/info"],
+  blofin: ["https://openapi.blofin.com/api/v1/market/funding-rate"],
 };
+const OPTIONS = {
+  hyperliquid: {
+    method: "POST", headers: { "Content-Type": "application/json" }, body: '{"type":"predictedFundings"}',
+  },
+};
+
+async function getJson(url, options) {
+  const resp = await fetch(url, { ...options, signal: AbortSignal.timeout(25000) });
+  if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+  return resp.json();
+}
 
 export async function fetchAll() {
   const sources = Object.keys(REQUESTS);
   const results = await Promise.allSettled(sources.map(async (source) => {
-    const [url, options] = REQUESTS[source];
-    const resp = await fetch(url, { ...options, signal: AbortSignal.timeout(25000) });
-    if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
-    return PARSERS[source](await resp.json());
+    return PARSERS[source](...await Promise.all(REQUESTS[source].map((url) => getJson(url, OPTIONS[source]))));
   }));
   const rates = [], failed = [];
   results.forEach((r, i) => (r.status === "fulfilled" ? rates.push(...r.value) : failed.push(sources[i])));

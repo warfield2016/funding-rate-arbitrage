@@ -13,6 +13,17 @@ TAKER_FEES = {
     "mexc": 0.0006,
     "hyperliquid": 0.00035,
     "paradex": 0.0,
+    "kucoin": 0.0006,
+    "htx": 0.0006,
+    "dydx": 0.0005,
+    "lighter": 0.0,
+    "aster": 0.0004,
+    "extended": 0.00035,
+    "backpack": 0.0005,
+    "pacifica": 0.0004,
+    "phemex": 0.0006,
+    "orderly": 0.0003,  # base fee; apps built on Orderly add their own on top
+    "blofin": 0.0006,
 }
 
 PAIRS = [

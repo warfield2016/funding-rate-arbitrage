@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Funding Rate Scanner</title>
-<meta name="description" content="Live funding rate spreads across six perpetual futures exchanges, with the days needed to pay back trading fees.">
+<meta name="description" content="Live funding rate spreads across 18 perpetual futures exchanges, 11 of them live in the browser, with the days needed to pay back trading fees.">
 <style>
 :root{color-scheme:light dark;--bg:#f7f7f7;--card:#fff;--ink:#191919;--dim:#5c5c5c;--line:#e7e7e7;--accent:#1f6fca}
 @media(prefers-color-scheme:dark){:root{--bg:#101010;--card:#191919;--ink:#efefef;--dim:#a8a8a8;--line:#303030;--accent:#5aa2f2}}
@@ -17,23 +17,28 @@ button,input{font:inherit;color:inherit;background:var(--card);border:1px solid 
 .scroll{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:10px}
 table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;white-space:nowrap}th,td{padding:9px 14px;text-align:right;border-bottom:1px solid var(--line)}
 tr:last-child td{border-bottom:0}th{font-size:13px;font-weight:600;color:var(--dim)}th:nth-child(-n+3),td:nth-child(-n+3){text-align:left}td:first-child{font-weight:600}
+.two th:nth-child(3),.two td:nth-child(3){text-align:right}
 </style>
 </head>
 <body><main>
 <h1>Funding Rate Scanner</h1>
 <p>Perpetual futures exchanges charge different funding rates for the same coin. This page finds the widest gap for each coin, then shows how many days the gap must last to pay back trading fees.</p>
-<p class="dim">Live data, requested by your browser directly from the exchanges. Source code and the full command line version, which adds MEXC, are <a href="https://github.com/warfield2016/funding-rate-arbitrage">on GitHub</a>.</p>
+<p class="dim">The scanner covers 18 exchanges. Your browser requests live rates from 11 of them. The other seven refuse requests from web pages, so the <a href="https://github.com/warfield2016/funding-rate-arbitrage">command line version on GitHub</a> covers those too.</p>
 <div class="bar"><button id="refresh">Refresh</button><label>Days held <input id="days" type="number" min="1" max="365" value="30"></label><span id="status" class="dim" role="status">Loading rates…</span></div>
 <div class="scroll"><table><thead><tr><th>Coin</th><th>Long on</th><th>Short on</th><th>Yearly spread</th><th>Days to break even</th><th>Net return</th></tr></thead><tbody id="rows"></tbody></table></div>
+<h2>Full scan of all 18 exchanges</h2>
+<p class="dim" id="scan">A saved result from the command line version.</p>
+<div class="scroll"><table class="two"><thead><tr><th>Exchange</th><th>On this page</th><th>Coins</th><th>Median yearly rate</th><th>Lowest</th><th>Highest</th></tr></thead><tbody id="venues"></tbody></table></div>
 <h2>How it works</h2>
 <p>Exchanges pay funding on different schedules, from every hour to every 8 hours, so each rate is first converted to a simple yearly rate. The scanner goes long where funding is lowest and short where it is highest. Costs are four taker fees: opening and closing both sides.</p>
 <h2>Limits</h2>
 <p>This is one moment in time, and wide spreads often close within hours. Net return assumes the spread holds for the whole period and is measured against the size of one side. Slippage, margin and liquidation risk are not included. This is a research tool. It does not place trades and is not financial advice.</p>
 </main>
 <script type="module">
-import { fetchAll, findOpportunities, netReturn } from "./scanner.mjs";
+import { fetchAll, findOpportunities, netReturn, TAKER_FEES } from "./scanner.mjs";
 const $ = (id) => document.getElementById(id);
-const name = (v) => v[0].toUpperCase() + v.slice(1), pct = (x) => (x * 100).toFixed(2) + "%";
+const NAMES = { mexc: "MEXC", kucoin: "KuCoin", htx: "HTX", dydx: "dYdX", blofin: "BloFin" };
+const name = (v) => NAMES[v] ?? v[0].toUpperCase() + v.slice(1), pct = (x) => (x * 100).toFixed(2) + "%";
 let found = [];
 function render() {
   const days = Math.min(365, Math.max(1, Number($("days").value) || 30));
@@ -53,6 +58,21 @@ async function load() {
   const venues = new Set(rates.map((r) => r.venue)).size;
   $("status").textContent = `${rates.length} rates from ${venues} exchanges at ${new Date().toLocaleTimeString()}` + (failed.length ? `. No answer from: ${failed.map(name).join(", ")}` : "");
 }
+async function loadScan() {
+  const { taken_at, rates } = await (await fetch("./snapshot.json")).json();
+  const venues = [...new Set(rates.map((r) => r.venue))].sort();
+  $("venues").replaceChildren(...venues.map((v) => {
+    const aprs = rates.filter((r) => r.venue === v).map((r) => r.apr).sort((a, b) => a - b), mid = aprs.length >> 1;
+    const median = aprs.length % 2 ? aprs[mid] : (aprs[mid - 1] + aprs[mid]) / 2;
+    const tr = document.createElement("tr");
+    for (const text of [name(v), v in TAKER_FEES ? "Live" : "Command line only", aprs.length, pct(median), pct(aprs[0]), pct(aprs.at(-1))])
+      tr.insertCell().textContent = text;
+    return tr;
+  }));
+  const when = new Date(taken_at).toLocaleString("en-GB", { dateStyle: "long", timeStyle: "short", timeZone: "UTC" });
+  $("scan").textContent = `A saved result from the command line version: ${rates.length} rates from ${venues.length} exchanges on ${when} UTC.`;
+}
+loadScan().catch(() => { $("scan").textContent = "The saved scan could not be loaded."; });
 $("refresh").onclick = load; $("days").oninput = render; load();
 </script>
 </body></html>

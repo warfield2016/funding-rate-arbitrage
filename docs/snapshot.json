@@ -1,0 +1,3474 @@
+{
+  "taken_at": "2026-12-15T11:25:59.176956+00:00",
+  "errors": {},
+  "rates": [
+    {
+      "venue": "binance",
+      "pair": "AAVE",
+      "rate": 6.22e-06,
+      "interval_hours": 8.0,
+      "apr": 0.0068109
+    },
+    {
+      "venue": "hyperliquid",
+      "pair": "AAVE",
+      "rate": 2.186e-07,
+      "interval_hours": 1.0,
+      "apr": 0.0019149360000000001
+    },
+    {
+      "venue": "bybit",
+      "pair": "AAVE",
+      "rate": -8.148e-05,
+      "interval_hours": 8.0,
+      "apr": -0.0892206
+    },
+    {
+      "venue": "binance",
+      "pair": "ADA",
+      "rate": -4.567e-05,
+      "interval_hours": 8.0,
+      "apr": -0.05000865
+    },
+    {
+      "venue": "hyperliquid",
+      "pair": "ADA",
+      "rate": 1.07005e-05,
+      "interval_hours": 1.0,
+      "apr": 0.09373638000000001
+    },
+    {
+      "venue": "bybit",
+      "pair": "ADA",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "binance",
+      "pair": "APT",
+      "rate": -0.00014268,
+      "interval_hours": 8.0,
+      "apr": -0.1562346
+    },
+    {
+      "venue": "hyperliquid",
+      "pair": "APT",
+      "rate": 1.25e-05,
+      "interval_hours": 1.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "bybit",
+      "pair": "APT",
+      "rate": -2.584e-05,
+      "interval_hours": 8.0,
+      "apr": -0.0282948
+    },
+    {
+      "venue": "binance",
+      "pair": "ARB",
+      "rate": -2.366e-05,
+      "interval_hours": 8.0,
+      "apr": -0.0259077
+    },
+    {
+      "venue": "hyperliquid",
+      "pair": "ARB",
+      "rate": 1.25e-05,
+      "interval_hours": 1.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "bybit",
+      "pair": "ARB",
+      "rate": -0.00011267,
+      "interval_hours": 8.0,
+      "apr": -0.12337365
+    },
+    {
+      "venue": "binance",
+      "pair": "ATOM",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "hyperliquid",
+      "pair": "ATOM",
+      "rate": -3.48784e-05,
+      "interval_hours": 1.0,
+      "apr": -0.305534784
+    },
+    {
+      "venue": "bybit",
+      "pair": "ATOM",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "binance",
+      "pair": "AVAX",
+      "rate": -2.016e-05,
+      "interval_hours": 8.0,
+      "apr": -0.0220752
+    },
+    {
+      "venue": "hyperliquid",
+      "pair": "AVAX",
+      "rate": -1.27279e-05,
+      "interval_hours": 1.0,
+      "apr": -0.11149640400000001
+    },
+    {
+      "venue": "bybit",
+      "pair": "AVAX",
+      "rate": -3.11e-06,
+      "interval_hours": 8.0,
+      "apr": -0.00340545
+    },
+    {
+      "venue": "binance",
+      "pair": "BNB",
+      "rate": 0.00011178,
+      "interval_hours": 8.0,
+      "apr": 0.12239910000000001
+    },
+    {
+      "venue": "hyperliquid",
+      "pair": "BNB",
+      "rate": 1.25e-05,
+      "interval_hours": 1.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "bybit",
+      "pair": "BNB",
+      "rate": 8.475e-05,
+      "interval_hours": 8.0,
+      "apr": 0.09280125
+    },
+    {
+      "venue": "binance",
+      "pair": "BTC",
+      "rate": 4.807e-05,
+      "interval_hours": 8.0,
+      "apr": 0.05263665
+    },
+    {
+      "venue": "hyperliquid",
+      "pair": "BTC",
+      "rate": 5.1233e-06,
+      "interval_hours": 1.0,
+      "apr": 0.044880107999999995
+    },
+    {
+      "venue": "bybit",
+      "pair": "BTC",
+      "rate": -4.12e-06,
+      "interval_hours": 8.0,
+      "apr": -0.0045114000000000005
+    },
+    {
+      "venue": "binance",
+      "pair": "DOGE",
+      "rate": 7.171e-05,
+      "interval_hours": 8.0,
+      "apr": 0.07852245000000001
+    },
+    {
+      "venue": "hyperliquid",
+      "pair": "DOGE",
+      "rate": 1.25e-05,
+      "interval_hours": 1.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "bybit",
+      "pair": "DOGE",
+      "rate": -3.12e-06,
+      "interval_hours": 8.0,
+      "apr": -0.0034164000000000004
+    },
+    {
+      "venue": "binance",
+      "pair": "DOT",
+      "rate": 3.977e-05,
+      "interval_hours": 8.0,
+      "apr": 0.04354815
+    },
+    {
+      "venue": "hyperliquid",
+      "pair": "DOT",
+      "rate": -1.42605e-05,
+      "interval_hours": 1.0,
+      "apr": -0.12492198
+    },
+    {
+      "venue": "bybit",
+      "pair": "DOT",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "binance",
+      "pair": "ENA",
+      "rate": 5e-05,
+      "interval_hours": 4.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "hyperliquid",
+      "pair": "ENA",
+      "rate": 1.25e-05,
+      "interval_hours": 1.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "bybit",
+      "pair": "ENA",
+      "rate": 5e-05,
+      "interval_hours": 4.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "binance",
+      "pair": "ETH",
+      "rate": -1.84e-05,
+      "interval_hours": 8.0,
+      "apr": -0.020148
+    },
+    {
+      "venue": "hyperliquid",
+      "pair": "ETH",
+      "rate": 5.4085e-06,
+      "interval_hours": 1.0,
+      "apr": 0.04737846
+    },
+    {
+      "venue": "bybit",
+      "pair": "ETH",
+      "rate": -7.421e-05,
+      "interval_hours": 8.0,
+      "apr": -0.08125995
+    },
+    {
+      "venue": "binance",
+      "pair": "FIL",
+      "rate": -0.00010855,
+      "interval_hours": 8.0,
+      "apr": -0.11886224999999999
+    },
+    {
+      "venue": "hyperliquid",
+      "pair": "FIL",
+      "rate": -1.76376e-05,
+      "interval_hours": 1.0,
+      "apr": -0.154505376
+    },
+    {
+      "venue": "bybit",
+      "pair": "FIL",
+      "rate": -0.00012519,
+      "interval_hours": 8.0,
+      "apr": -0.13708305
+    },
+    {
+      "venue": "binance",
+      "pair": "INJ",
+      "rate": -3.567e-05,
+      "interval_hours": 8.0,
+      "apr": -0.03905865
+    },
+    {
+      "venue": "hyperliquid",
+      "pair": "INJ",
+      "rate": 1.24594e-05,
+      "interval_hours": 1.0,
+      "apr": 0.10914434399999999
+    },
+    {
+      "venue": "bybit",
+      "pair": "INJ",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "binance",
+      "pair": "JTO",
+      "rate": 5e-05,
+      "interval_hours": 4.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "hyperliquid",
+      "pair": "JTO",
+      "rate": 7.6598e-06,
+      "interval_hours": 1.0,
+      "apr": 0.067099848
+    },
+    {
+      "venue": "bybit",
+      "pair": "JTO",
+      "rate": 5e-05,
+      "interval_hours": 4.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "binance",
+      "pair": "LINK",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "hyperliquid",
+      "pair": "LINK",
+      "rate": 1.25e-05,
+      "interval_hours": 1.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "bybit",
+      "pair": "LINK",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "binance",
+      "pair": "NEAR",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "hyperliquid",
+      "pair": "NEAR",
+      "rate": 1.25e-05,
+      "interval_hours": 1.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "bybit",
+      "pair": "NEAR",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "binance",
+      "pair": "OP",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "hyperliquid",
+      "pair": "OP",
+      "rate": 1.09964e-05,
+      "interval_hours": 1.0,
+      "apr": 0.096328464
+    },
+    {
+      "venue": "bybit",
+      "pair": "OP",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "binance",
+      "pair": "PENDLE",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "hyperliquid",
+      "pair": "PENDLE",
+      "rate": 1.25e-05,
+      "interval_hours": 1.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "bybit",
+      "pair": "PENDLE",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "binance",
+      "pair": "RENDER",
+      "rate": -0.00011943,
+      "interval_hours": 4.0,
+      "apr": -0.2615517
+    },
+    {
+      "venue": "hyperliquid",
+      "pair": "RENDER",
+      "rate": 9.3793e-06,
+      "interval_hours": 1.0,
+      "apr": 0.082162668
+    },
+    {
+      "venue": "bybit",
+      "pair": "RENDER",
+      "rate": 5e-05,
+      "interval_hours": 4.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "binance",
+      "pair": "SEI",
+      "rate": 6.612e-05,
+      "interval_hours": 8.0,
+      "apr": 0.07240139999999999
+    },
+    {
+      "venue": "hyperliquid",
+      "pair": "SEI",
+      "rate": 1.25e-05,
+      "interval_hours": 1.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "bybit",
+      "pair": "SEI",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "binance",
+      "pair": "SOL",
+      "rate": 4.375e-05,
+      "interval_hours": 8.0,
+      "apr": 0.04790625
+    },
+    {
+      "venue": "hyperliquid",
+      "pair": "SOL",
+      "rate": 3.8323e-06,
+      "interval_hours": 1.0,
+      "apr": 0.033570947999999996
+    },
+    {
+      "venue": "bybit",
+      "pair": "SOL",
+      "rate": 7.896e-05,
+      "interval_hours": 8.0,
+      "apr": 0.0864612
+    },
+    {
+      "venue": "binance",
+      "pair": "STX",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "hyperliquid",
+      "pair": "STX",
+      "rate": 1.25e-05,
+      "interval_hours": 1.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "bybit",
+      "pair": "STX",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "binance",
+      "pair": "SUI",
+      "rate": -0.00024783,
+      "interval_hours": 8.0,
+      "apr": -0.27137384999999997
+    },
+    {
+      "venue": "hyperliquid",
+      "pair": "SUI",
+      "rate": -1.43818e-05,
+      "interval_hours": 1.0,
+      "apr": -0.125984568
+    },
+    {
+      "venue": "bybit",
+      "pair": "SUI",
+      "rate": -0.00019919,
+      "interval_hours": 8.0,
+      "apr": -0.21811305
+    },
+    {
+      "venue": "binance",
+      "pair": "TIA",
+      "rate": 4.864e-05,
+      "interval_hours": 4.0,
+      "apr": 0.10652160000000001
+    },
+    {
+      "venue": "hyperliquid",
+      "pair": "TIA",
+      "rate": -1.20926e-05,
+      "interval_hours": 1.0,
+      "apr": -0.105931176
+    },
+    {
+      "venue": "bybit",
+      "pair": "TIA",
+      "rate": 3.737e-05,
+      "interval_hours": 4.0,
+      "apr": 0.0818403
+    },
+    {
+      "venue": "binance",
+      "pair": "UNI",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "hyperliquid",
+      "pair": "UNI",
+      "rate": 1.25e-05,
+      "interval_hours": 1.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "bybit",
+      "pair": "UNI",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "binance",
+      "pair": "WIF",
+      "rate": 5e-05,
+      "interval_hours": 4.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "hyperliquid",
+      "pair": "WIF",
+      "rate": 1.25e-05,
+      "interval_hours": 1.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "bybit",
+      "pair": "WIF",
+      "rate": 5e-05,
+      "interval_hours": 4.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "binance",
+      "pair": "XRP",
+      "rate": -3.433e-05,
+      "interval_hours": 8.0,
+      "apr": -0.037591349999999996
+    },
+    {
+      "venue": "hyperliquid",
+      "pair": "XRP",
+      "rate": -1.07773e-05,
+      "interval_hours": 1.0,
+      "apr": -0.094409148
+    },
+    {
+      "venue": "bybit",
+      "pair": "XRP",
+      "rate": -0.00012295,
+      "interval_hours": 8.0,
+      "apr": -0.13463025
+    },
+    {
+      "venue": "binance",
+      "pair": "PEPE",
+      "rate": -8.751e-05,
+      "interval_hours": 8.0,
+      "apr": -0.09582344999999999
+    },
+    {
+      "venue": "hyperliquid",
+      "pair": "PEPE",
+      "rate": -7.2327e-06,
+      "interval_hours": 1.0,
+      "apr": -0.063358452
+    },
+    {
+      "venue": "bybit",
+      "pair": "PEPE",
+      "rate": 5.65e-06,
+      "interval_hours": 8.0,
+      "apr": 0.00618675
+    },
+    {
+      "venue": "paradex",
+      "pair": "AAVE",
+      "rate": -4.1907959e-05,
+      "interval_hours": 8,
+      "apr": -0.045889215105
+    },
+    {
+      "venue": "paradex",
+      "pair": "ADA",
+      "rate": 6.5173537e-05,
+      "interval_hours": 8,
+      "apr": 0.071365023015
+    },
+    {
+      "venue": "paradex",
+      "pair": "AVAX",
+      "rate": -2.6243388e-05,
+      "interval_hours": 8,
+      "apr": -0.028736509860000002
+    },
+    {
+      "venue": "paradex",
+      "pair": "BNB",
+      "rate": 9.9394102e-05,
+      "interval_hours": 8,
+      "apr": 0.10883654169
+    },
+    {
+      "venue": "paradex",
+      "pair": "BTC",
+      "rate": 9.1906e-07,
+      "interval_hours": 8,
+      "apr": 0.0010063707
+    },
+    {
+      "venue": "paradex",
+      "pair": "DOGE",
+      "rate": 6.1146428e-05,
+      "interval_hours": 8,
+      "apr": 0.06695533866
+    },
+    {
+      "venue": "paradex",
+      "pair": "ENA",
+      "rate": 9.9727524e-05,
+      "interval_hours": 8,
+      "apr": 0.10920163878
+    },
+    {
+      "venue": "paradex",
+      "pair": "ETH",
+      "rate": -2.5946086e-05,
+      "interval_hours": 8,
+      "apr": -0.02841096417
+    },
+    {
+      "venue": "paradex",
+      "pair": "LINK",
+      "rate": 7.4764305e-05,
+      "interval_hours": 8,
+      "apr": 0.08186691397500001
+    },
+    {
+      "venue": "paradex",
+      "pair": "NEAR",
+      "rate": 9.7939943e-05,
+      "interval_hours": 8,
+      "apr": 0.107244237585
+    },
+    {
+      "venue": "paradex",
+      "pair": "PENDLE",
+      "rate": 9.8840804e-05,
+      "interval_hours": 8,
+      "apr": 0.10823068038
+    },
+    {
+      "venue": "paradex",
+      "pair": "SOL",
+      "rate": 6.9673348e-05,
+      "interval_hours": 8,
+      "apr": 0.07629231606
+    },
+    {
+      "venue": "paradex",
+      "pair": "SUI",
+      "rate": -0.000143048146,
+      "interval_hours": 8,
+      "apr": -0.15663771987
+    },
+    {
+      "venue": "paradex",
+      "pair": "UNI",
+      "rate": 7.7425712e-05,
+      "interval_hours": 8,
+      "apr": 0.08478115464
+    },
+    {
+      "venue": "paradex",
+      "pair": "XRP",
+      "rate": -4.9527665e-05,
+      "interval_hours": 8,
+      "apr": -0.054232793175
+    },
+    {
+      "venue": "paradex",
+      "pair": "PEPE",
+      "rate": 6.966028e-06,
+      "interval_hours": 8,
+      "apr": 0.00762780066
+    },
+    {
+      "venue": "gate",
+      "pair": "AAVE",
+      "rate": -2.7e-05,
+      "interval_hours": 8.0,
+      "apr": -0.029564999999999998
+    },
+    {
+      "venue": "gate",
+      "pair": "ADA",
+      "rate": 5.64e-05,
+      "interval_hours": 8.0,
+      "apr": 0.061758
+    },
+    {
+      "venue": "gate",
+      "pair": "APT",
+      "rate": -3.58e-05,
+      "interval_hours": 8.0,
+      "apr": -0.039201
+    },
+    {
+      "venue": "gate",
+      "pair": "ARB",
+      "rate": -0.0001926,
+      "interval_hours": 8.0,
+      "apr": -0.210897
+    },
+    {
+      "venue": "gate",
+      "pair": "ATOM",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "gate",
+      "pair": "AVAX",
+      "rate": -9.22e-05,
+      "interval_hours": 8.0,
+      "apr": -0.10095900000000001
+    },
+    {
+      "venue": "gate",
+      "pair": "BNB",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "gate",
+      "pair": "BTC",
+      "rate": -2.05e-05,
+      "interval_hours": 8.0,
+      "apr": -0.0224475
+    },
+    {
+      "venue": "gate",
+      "pair": "DOGE",
+      "rate": 3.44e-05,
+      "interval_hours": 8.0,
+      "apr": 0.037668
+    },
+    {
+      "venue": "gate",
+      "pair": "DOT",
+      "rate": 6.45e-05,
+      "interval_hours": 8.0,
+      "apr": 0.0706275
+    },
+    {
+      "venue": "gate",
+      "pair": "ENA",
+      "rate": -8.8e-06,
+      "interval_hours": 4.0,
+      "apr": -0.019272
+    },
+    {
+      "venue": "gate",
+      "pair": "ETH",
+      "rate": -9.78e-05,
+      "interval_hours": 8.0,
+      "apr": -0.107091
+    },
+    {
+      "venue": "gate",
+      "pair": "FIL",
+      "rate": -9.67e-05,
+      "interval_hours": 8.0,
+      "apr": -0.10588650000000001
+    },
+    {
+      "venue": "gate",
+      "pair": "INJ",
+      "rate": -8.61e-05,
+      "interval_hours": 8.0,
+      "apr": -0.0942795
+    },
+    {
+      "venue": "gate",
+      "pair": "JTO",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "gate",
+      "pair": "LINK",
+      "rate": -1.1e-06,
+      "interval_hours": 8.0,
+      "apr": -0.0012045
+    },
+    {
+      "venue": "gate",
+      "pair": "NEAR",
+      "rate": 8.73e-05,
+      "interval_hours": 8.0,
+      "apr": 0.0955935
+    },
+    {
+      "venue": "gate",
+      "pair": "OP",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "gate",
+      "pair": "PENDLE",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "gate",
+      "pair": "PEPE",
+      "rate": -3.77e-05,
+      "interval_hours": 8.0,
+      "apr": -0.0412815
+    },
+    {
+      "venue": "gate",
+      "pair": "RENDER",
+      "rate": 5e-05,
+      "interval_hours": 4.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "gate",
+      "pair": "SEI",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "gate",
+      "pair": "SOL",
+      "rate": -1.1e-06,
+      "interval_hours": 8.0,
+      "apr": -0.0012045
+    },
+    {
+      "venue": "gate",
+      "pair": "STX",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "gate",
+      "pair": "SUI",
+      "rate": -0.0001292,
+      "interval_hours": 8.0,
+      "apr": -0.141474
+    },
+    {
+      "venue": "gate",
+      "pair": "TIA",
+      "rate": -2.29e-05,
+      "interval_hours": 4.0,
+      "apr": -0.050151
+    },
+    {
+      "venue": "gate",
+      "pair": "UNI",
+      "rate": 6.49e-05,
+      "interval_hours": 8.0,
+      "apr": 0.0710655
+    },
+    {
+      "venue": "gate",
+      "pair": "WIF",
+      "rate": 5e-05,
+      "interval_hours": 4.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "gate",
+      "pair": "XRP",
+      "rate": -2.19e-05,
+      "interval_hours": 8.0,
+      "apr": -0.023980500000000002
+    },
+    {
+      "venue": "bitget",
+      "pair": "BTC",
+      "rate": -4.6e-05,
+      "interval_hours": 8.0,
+      "apr": -0.05037
+    },
+    {
+      "venue": "bitget",
+      "pair": "ETH",
+      "rate": -0.000154,
+      "interval_hours": 8.0,
+      "apr": -0.16863
+    },
+    {
+      "venue": "bitget",
+      "pair": "XRP",
+      "rate": 4e-05,
+      "interval_hours": 8.0,
+      "apr": 0.043800000000000006
+    },
+    {
+      "venue": "bitget",
+      "pair": "ADA",
+      "rate": -4.4e-05,
+      "interval_hours": 8.0,
+      "apr": -0.04818
+    },
+    {
+      "venue": "bitget",
+      "pair": "LINK",
+      "rate": 8.7e-05,
+      "interval_hours": 8.0,
+      "apr": 0.095265
+    },
+    {
+      "venue": "bitget",
+      "pair": "DOT",
+      "rate": 9.3e-05,
+      "interval_hours": 8.0,
+      "apr": 0.101835
+    },
+    {
+      "venue": "bitget",
+      "pair": "DOGE",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "bitget",
+      "pair": "SOL",
+      "rate": 2.3e-05,
+      "interval_hours": 8.0,
+      "apr": 0.025185
+    },
+    {
+      "venue": "bitget",
+      "pair": "BNB",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "bitget",
+      "pair": "UNI",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "bitget",
+      "pair": "AAVE",
+      "rate": -5.3e-05,
+      "interval_hours": 8.0,
+      "apr": -0.058035
+    },
+    {
+      "venue": "bitget",
+      "pair": "FIL",
+      "rate": -0.000142,
+      "interval_hours": 8.0,
+      "apr": -0.15549000000000002
+    },
+    {
+      "venue": "bitget",
+      "pair": "ATOM",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "bitget",
+      "pair": "AVAX",
+      "rate": -1.9e-05,
+      "interval_hours": 8.0,
+      "apr": -0.020805
+    },
+    {
+      "venue": "bitget",
+      "pair": "NEAR",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "bitget",
+      "pair": "APT",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "bitget",
+      "pair": "OP",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "bitget",
+      "pair": "STX",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "bitget",
+      "pair": "INJ",
+      "rate": -2e-05,
+      "interval_hours": 8.0,
+      "apr": -0.021900000000000003
+    },
+    {
+      "venue": "bitget",
+      "pair": "ARB",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "bitget",
+      "pair": "SUI",
+      "rate": -9.7e-05,
+      "interval_hours": 8.0,
+      "apr": -0.106215
+    },
+    {
+      "venue": "bitget",
+      "pair": "PEPE",
+      "rate": -5.3e-05,
+      "interval_hours": 8.0,
+      "apr": -0.058035
+    },
+    {
+      "venue": "bitget",
+      "pair": "PENDLE",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "bitget",
+      "pair": "SEI",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "bitget",
+      "pair": "TIA",
+      "rate": -1.1e-05,
+      "interval_hours": 4.0,
+      "apr": -0.02409
+    },
+    {
+      "venue": "bitget",
+      "pair": "JTO",
+      "rate": 5e-05,
+      "interval_hours": 4.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "bitget",
+      "pair": "WIF",
+      "rate": 5e-05,
+      "interval_hours": 4.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "bitget",
+      "pair": "ENA",
+      "rate": 5e-05,
+      "interval_hours": 4.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "bitget",
+      "pair": "RENDER",
+      "rate": 5e-05,
+      "interval_hours": 4.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "mexc",
+      "pair": "BTC",
+      "rate": 4.8e-05,
+      "interval_hours": 8.0,
+      "apr": 0.05256
+    },
+    {
+      "venue": "mexc",
+      "pair": "ETH",
+      "rate": -1.8e-05,
+      "interval_hours": 8.0,
+      "apr": -0.019710000000000002
+    },
+    {
+      "venue": "mexc",
+      "pair": "SOL",
+      "rate": 4.3e-05,
+      "interval_hours": 8.0,
+      "apr": 0.047085
+    },
+    {
+      "venue": "mexc",
+      "pair": "XRP",
+      "rate": -3.4e-05,
+      "interval_hours": 8.0,
+      "apr": -0.03723
+    },
+    {
+      "venue": "mexc",
+      "pair": "NEAR",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "mexc",
+      "pair": "SUI",
+      "rate": -0.000247,
+      "interval_hours": 8.0,
+      "apr": -0.270465
+    },
+    {
+      "venue": "mexc",
+      "pair": "LINK",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "mexc",
+      "pair": "ENA",
+      "rate": 5e-05,
+      "interval_hours": 4.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "mexc",
+      "pair": "PEPE",
+      "rate": -8.7e-05,
+      "interval_hours": 8.0,
+      "apr": -0.095265
+    },
+    {
+      "venue": "mexc",
+      "pair": "DOGE",
+      "rate": 7.1e-05,
+      "interval_hours": 8.0,
+      "apr": 0.07774500000000001
+    },
+    {
+      "venue": "mexc",
+      "pair": "ADA",
+      "rate": -4.5e-05,
+      "interval_hours": 8.0,
+      "apr": -0.049275000000000006
+    },
+    {
+      "venue": "mexc",
+      "pair": "BNB",
+      "rate": 0.000111,
+      "interval_hours": 8.0,
+      "apr": 0.121545
+    },
+    {
+      "venue": "mexc",
+      "pair": "AVAX",
+      "rate": -2e-05,
+      "interval_hours": 8.0,
+      "apr": -0.021900000000000003
+    },
+    {
+      "venue": "mexc",
+      "pair": "INJ",
+      "rate": -0.000228,
+      "interval_hours": 8.0,
+      "apr": -0.24966000000000002
+    },
+    {
+      "venue": "mexc",
+      "pair": "ARB",
+      "rate": -7.4e-05,
+      "interval_hours": 8.0,
+      "apr": -0.08102999999999999
+    },
+    {
+      "venue": "mexc",
+      "pair": "AAVE",
+      "rate": 6e-06,
+      "interval_hours": 8.0,
+      "apr": 0.00657
+    },
+    {
+      "venue": "mexc",
+      "pair": "UNI",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "mexc",
+      "pair": "DOT",
+      "rate": 3.9e-05,
+      "interval_hours": 8.0,
+      "apr": 0.042705
+    },
+    {
+      "venue": "mexc",
+      "pair": "TIA",
+      "rate": 4.8e-05,
+      "interval_hours": 4.0,
+      "apr": 0.10512
+    },
+    {
+      "venue": "mexc",
+      "pair": "APT",
+      "rate": -0.000142,
+      "interval_hours": 8.0,
+      "apr": -0.15549000000000002
+    },
+    {
+      "venue": "mexc",
+      "pair": "WIF",
+      "rate": 5e-05,
+      "interval_hours": 4.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "mexc",
+      "pair": "RENDER",
+      "rate": -0.000119,
+      "interval_hours": 4.0,
+      "apr": -0.26061
+    },
+    {
+      "venue": "mexc",
+      "pair": "OP",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "mexc",
+      "pair": "SEI",
+      "rate": 6.6e-05,
+      "interval_hours": 8.0,
+      "apr": 0.07227
+    },
+    {
+      "venue": "mexc",
+      "pair": "ATOM",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "mexc",
+      "pair": "PENDLE",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "mexc",
+      "pair": "JTO",
+      "rate": 5e-05,
+      "interval_hours": 4.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "mexc",
+      "pair": "STX",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "kucoin",
+      "pair": "BTC",
+      "rate": 4.4e-05,
+      "interval_hours": 8.0,
+      "apr": 0.04818
+    },
+    {
+      "venue": "kucoin",
+      "pair": "ETH",
+      "rate": 1.9e-05,
+      "interval_hours": 8.0,
+      "apr": 0.020805
+    },
+    {
+      "venue": "kucoin",
+      "pair": "SOL",
+      "rate": 7.3e-05,
+      "interval_hours": 8.0,
+      "apr": 0.07993499999999999
+    },
+    {
+      "venue": "kucoin",
+      "pair": "WIF",
+      "rate": 5e-05,
+      "interval_hours": 4.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "kucoin",
+      "pair": "PEPE",
+      "rate": 7.9e-05,
+      "interval_hours": 8.0,
+      "apr": 0.086505
+    },
+    {
+      "venue": "kucoin",
+      "pair": "DOGE",
+      "rate": -1.2e-05,
+      "interval_hours": 8.0,
+      "apr": -0.01314
+    },
+    {
+      "venue": "kucoin",
+      "pair": "XRP",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "kucoin",
+      "pair": "AAVE",
+      "rate": -0.000115,
+      "interval_hours": 8.0,
+      "apr": -0.125925
+    },
+    {
+      "venue": "kucoin",
+      "pair": "ADA",
+      "rate": -0.000104,
+      "interval_hours": 8.0,
+      "apr": -0.11388
+    },
+    {
+      "venue": "kucoin",
+      "pair": "APT",
+      "rate": -0.000257,
+      "interval_hours": 8.0,
+      "apr": -0.281415
+    },
+    {
+      "venue": "kucoin",
+      "pair": "ARB",
+      "rate": 6.3e-05,
+      "interval_hours": 8.0,
+      "apr": 0.068985
+    },
+    {
+      "venue": "kucoin",
+      "pair": "ATOM",
+      "rate": -0.000115,
+      "interval_hours": 8.0,
+      "apr": -0.125925
+    },
+    {
+      "venue": "kucoin",
+      "pair": "AVAX",
+      "rate": 1.8e-05,
+      "interval_hours": 8.0,
+      "apr": 0.019710000000000002
+    },
+    {
+      "venue": "kucoin",
+      "pair": "BNB",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "kucoin",
+      "pair": "DOT",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "kucoin",
+      "pair": "ENA",
+      "rate": 3.8e-05,
+      "interval_hours": 4.0,
+      "apr": 0.08322
+    },
+    {
+      "venue": "kucoin",
+      "pair": "FIL",
+      "rate": -0.000407,
+      "interval_hours": 8.0,
+      "apr": -0.44566500000000003
+    },
+    {
+      "venue": "kucoin",
+      "pair": "INJ",
+      "rate": -9.2e-05,
+      "interval_hours": 8.0,
+      "apr": -0.10074
+    },
+    {
+      "venue": "kucoin",
+      "pair": "JTO",
+      "rate": 5e-05,
+      "interval_hours": 4.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "kucoin",
+      "pair": "LINK",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "kucoin",
+      "pair": "NEAR",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "kucoin",
+      "pair": "OP",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "kucoin",
+      "pair": "PENDLE",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "kucoin",
+      "pair": "RENDER",
+      "rate": -1e-06,
+      "interval_hours": 4.0,
+      "apr": -0.00219
+    },
+    {
+      "venue": "kucoin",
+      "pair": "SEI",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "kucoin",
+      "pair": "STX",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "kucoin",
+      "pair": "SUI",
+      "rate": 3.2e-05,
+      "interval_hours": 8.0,
+      "apr": 0.03504
+    },
+    {
+      "venue": "kucoin",
+      "pair": "TIA",
+      "rate": 5e-05,
+      "interval_hours": 4.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "kucoin",
+      "pair": "UNI",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "htx",
+      "pair": "APT",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "htx",
+      "pair": "SOL",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "htx",
+      "pair": "AAVE",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "htx",
+      "pair": "DOGE",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "htx",
+      "pair": "ENA",
+      "rate": 5e-05,
+      "interval_hours": 4.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "htx",
+      "pair": "XRP",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "htx",
+      "pair": "BNB",
+      "rate": 0.0,
+      "interval_hours": 8.0,
+      "apr": 0.0
+    },
+    {
+      "venue": "htx",
+      "pair": "ARB",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "htx",
+      "pair": "DOT",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "htx",
+      "pair": "BTC",
+      "rate": 3.3223224696834e-05,
+      "interval_hours": 8.0,
+      "apr": 0.03637943104303323
+    },
+    {
+      "venue": "htx",
+      "pair": "TIA",
+      "rate": -0.000206925657930524,
+      "interval_hours": 4.0,
+      "apr": -0.45316719086784757
+    },
+    {
+      "venue": "htx",
+      "pair": "ADA",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "htx",
+      "pair": "UNI",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "htx",
+      "pair": "PEPE",
+      "rate": -2.9348165914043e-05,
+      "interval_hours": 8.0,
+      "apr": -0.032136241675877086
+    },
+    {
+      "venue": "htx",
+      "pair": "LINK",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "htx",
+      "pair": "OP",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "htx",
+      "pair": "SUI",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "htx",
+      "pair": "FIL",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "htx",
+      "pair": "ATOM",
+      "rate": -0.000725638913246345,
+      "interval_hours": 8.0,
+      "apr": -0.7945746100047477
+    },
+    {
+      "venue": "htx",
+      "pair": "ETH",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "htx",
+      "pair": "WIF",
+      "rate": 5e-05,
+      "interval_hours": 4.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "htx",
+      "pair": "NEAR",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "htx",
+      "pair": "AVAX",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "dydx",
+      "pair": "BTC",
+      "rate": 9.8557692307692e-07,
+      "interval_hours": 1,
+      "apr": 0.00863365384615382
+    },
+    {
+      "venue": "dydx",
+      "pair": "ETH",
+      "rate": -1.0096153846154e-07,
+      "interval_hours": 1,
+      "apr": -0.0008844230769230904
+    },
+    {
+      "venue": "dydx",
+      "pair": "LINK",
+      "rate": 0.0,
+      "interval_hours": 1,
+      "apr": 0.0
+    },
+    {
+      "venue": "dydx",
+      "pair": "SOL",
+      "rate": 0.0,
+      "interval_hours": 1,
+      "apr": 0.0
+    },
+    {
+      "venue": "dydx",
+      "pair": "ADA",
+      "rate": 0.0,
+      "interval_hours": 1,
+      "apr": 0.0
+    },
+    {
+      "venue": "dydx",
+      "pair": "AVAX",
+      "rate": 0.0,
+      "interval_hours": 1,
+      "apr": 0.0
+    },
+    {
+      "venue": "dydx",
+      "pair": "FIL",
+      "rate": 0.0,
+      "interval_hours": 1,
+      "apr": 0.0
+    },
+    {
+      "venue": "dydx",
+      "pair": "DOGE",
+      "rate": 0.0,
+      "interval_hours": 1,
+      "apr": 0.0
+    },
+    {
+      "venue": "dydx",
+      "pair": "ATOM",
+      "rate": 0.0,
+      "interval_hours": 1,
+      "apr": 0.0
+    },
+    {
+      "venue": "dydx",
+      "pair": "DOT",
+      "rate": 0.0,
+      "interval_hours": 1,
+      "apr": 0.0
+    },
+    {
+      "venue": "dydx",
+      "pair": "UNI",
+      "rate": 0.0,
+      "interval_hours": 1,
+      "apr": 0.0
+    },
+    {
+      "venue": "dydx",
+      "pair": "NEAR",
+      "rate": 0.0,
+      "interval_hours": 1,
+      "apr": 0.0
+    },
+    {
+      "venue": "dydx",
+      "pair": "APT",
+      "rate": 0.0,
+      "interval_hours": 1,
+      "apr": 0.0
+    },
+    {
+      "venue": "dydx",
+      "pair": "ARB",
+      "rate": 0.0,
+      "interval_hours": 1,
+      "apr": 0.0
+    },
+    {
+      "venue": "dydx",
+      "pair": "PEPE",
+      "rate": 0.0,
+      "interval_hours": 1,
+      "apr": 0.0
+    },
+    {
+      "venue": "dydx",
+      "pair": "SEI",
+      "rate": 2.16826923076923e-06,
+      "interval_hours": 1,
+      "apr": 0.018994038461538455
+    },
+    {
+      "venue": "dydx",
+      "pair": "SUI",
+      "rate": 0.0,
+      "interval_hours": 1,
+      "apr": 0.0
+    },
+    {
+      "venue": "dydx",
+      "pair": "XRP",
+      "rate": 0.0,
+      "interval_hours": 1,
+      "apr": 0.0
+    },
+    {
+      "venue": "dydx",
+      "pair": "TIA",
+      "rate": 0.0,
+      "interval_hours": 1,
+      "apr": 0.0
+    },
+    {
+      "venue": "dydx",
+      "pair": "AAVE",
+      "rate": 0.0,
+      "interval_hours": 1,
+      "apr": 0.0
+    },
+    {
+      "venue": "dydx",
+      "pair": "BNB",
+      "rate": 0.0,
+      "interval_hours": 1,
+      "apr": 0.0
+    },
+    {
+      "venue": "dydx",
+      "pair": "RENDER",
+      "rate": -3.7980769230769e-07,
+      "interval_hours": 1,
+      "apr": -0.0033271153846153646
+    },
+    {
+      "venue": "dydx",
+      "pair": "INJ",
+      "rate": 0.0,
+      "interval_hours": 1,
+      "apr": 0.0
+    },
+    {
+      "venue": "lighter",
+      "pair": "INJ",
+      "rate": 6.4e-05,
+      "interval_hours": 8,
+      "apr": 0.07008
+    },
+    {
+      "venue": "lighter",
+      "pair": "AAVE",
+      "rate": -0.000416,
+      "interval_hours": 8,
+      "apr": -0.45552
+    },
+    {
+      "venue": "lighter",
+      "pair": "TIA",
+      "rate": -0.00019199999999999998,
+      "interval_hours": 8,
+      "apr": -0.21023999999999998
+    },
+    {
+      "venue": "lighter",
+      "pair": "BTC",
+      "rate": -4.7999999999999994e-05,
+      "interval_hours": 8,
+      "apr": -0.052559999999999996
+    },
+    {
+      "venue": "lighter",
+      "pair": "PENDLE",
+      "rate": 6.4e-05,
+      "interval_hours": 8,
+      "apr": 0.07008
+    },
+    {
+      "venue": "lighter",
+      "pair": "WIF",
+      "rate": 9.599999999999999e-05,
+      "interval_hours": 8,
+      "apr": 0.10511999999999999
+    },
+    {
+      "venue": "lighter",
+      "pair": "SOL",
+      "rate": 9.599999999999999e-05,
+      "interval_hours": 8,
+      "apr": 0.10511999999999999
+    },
+    {
+      "venue": "lighter",
+      "pair": "UNI",
+      "rate": 9.599999999999999e-05,
+      "interval_hours": 8,
+      "apr": 0.10511999999999999
+    },
+    {
+      "venue": "lighter",
+      "pair": "JTO",
+      "rate": 9.599999999999999e-05,
+      "interval_hours": 8,
+      "apr": 0.10511999999999999
+    },
+    {
+      "venue": "lighter",
+      "pair": "DOT",
+      "rate": -0.00019199999999999998,
+      "interval_hours": 8,
+      "apr": -0.21023999999999998
+    },
+    {
+      "venue": "lighter",
+      "pair": "OP",
+      "rate": 9.599999999999999e-05,
+      "interval_hours": 8,
+      "apr": 0.10511999999999999
+    },
+    {
+      "venue": "lighter",
+      "pair": "ADA",
+      "rate": 9.599999999999999e-05,
+      "interval_hours": 8,
+      "apr": 0.10511999999999999
+    },
+    {
+      "venue": "lighter",
+      "pair": "FIL",
+      "rate": -0.000576,
+      "interval_hours": 8,
+      "apr": -0.6307200000000001
+    },
+    {
+      "venue": "lighter",
+      "pair": "SEI",
+      "rate": 9.599999999999999e-05,
+      "interval_hours": 8,
+      "apr": 0.10511999999999999
+    },
+    {
+      "venue": "lighter",
+      "pair": "BNB",
+      "rate": 9.599999999999999e-05,
+      "interval_hours": 8,
+      "apr": 0.10511999999999999
+    },
+    {
+      "venue": "lighter",
+      "pair": "ETH",
+      "rate": -4.7999999999999994e-05,
+      "interval_hours": 8,
+      "apr": -0.052559999999999996
+    },
+    {
+      "venue": "lighter",
+      "pair": "APT",
+      "rate": 9.599999999999999e-05,
+      "interval_hours": 8,
+      "apr": 0.10511999999999999
+    },
+    {
+      "venue": "lighter",
+      "pair": "ARB",
+      "rate": -0.00028000000000000003,
+      "interval_hours": 8,
+      "apr": -0.30660000000000004
+    },
+    {
+      "venue": "lighter",
+      "pair": "ENA",
+      "rate": 9.599999999999999e-05,
+      "interval_hours": 8,
+      "apr": 0.10511999999999999
+    },
+    {
+      "venue": "lighter",
+      "pair": "DOGE",
+      "rate": 9.599999999999999e-05,
+      "interval_hours": 8,
+      "apr": 0.10511999999999999
+    },
+    {
+      "venue": "lighter",
+      "pair": "AVAX",
+      "rate": 9.599999999999999e-05,
+      "interval_hours": 8,
+      "apr": 0.10511999999999999
+    },
+    {
+      "venue": "lighter",
+      "pair": "SUI",
+      "rate": -6.4e-05,
+      "interval_hours": 8,
+      "apr": -0.07008
+    },
+    {
+      "venue": "lighter",
+      "pair": "PEPE",
+      "rate": 9.599999999999999e-05,
+      "interval_hours": 8,
+      "apr": 0.10511999999999999
+    },
+    {
+      "venue": "lighter",
+      "pair": "NEAR",
+      "rate": 9.599999999999999e-05,
+      "interval_hours": 8,
+      "apr": 0.10511999999999999
+    },
+    {
+      "venue": "lighter",
+      "pair": "XRP",
+      "rate": 0.0,
+      "interval_hours": 8,
+      "apr": 0.0
+    },
+    {
+      "venue": "lighter",
+      "pair": "LINK",
+      "rate": 4.7999999999999994e-05,
+      "interval_hours": 8,
+      "apr": 0.052559999999999996
+    },
+    {
+      "venue": "aster",
+      "pair": "PENDLE",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "aster",
+      "pair": "STX",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "aster",
+      "pair": "FIL",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "aster",
+      "pair": "DOT",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "aster",
+      "pair": "SEI",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "aster",
+      "pair": "ETH",
+      "rate": 5.153e-05,
+      "interval_hours": 8.0,
+      "apr": 0.056425350000000006
+    },
+    {
+      "venue": "aster",
+      "pair": "SUI",
+      "rate": -0.00014197,
+      "interval_hours": 8.0,
+      "apr": -0.15545715
+    },
+    {
+      "venue": "aster",
+      "pair": "TIA",
+      "rate": -5.563e-05,
+      "interval_hours": 4.0,
+      "apr": -0.1218297
+    },
+    {
+      "venue": "aster",
+      "pair": "PEPE",
+      "rate": -4.451e-05,
+      "interval_hours": 8.0,
+      "apr": -0.048738449999999996
+    },
+    {
+      "venue": "aster",
+      "pair": "INJ",
+      "rate": -8.307e-05,
+      "interval_hours": 8.0,
+      "apr": -0.09096165
+    },
+    {
+      "venue": "aster",
+      "pair": "RENDER",
+      "rate": -4.081e-05,
+      "interval_hours": 4.0,
+      "apr": -0.08937389999999999
+    },
+    {
+      "venue": "aster",
+      "pair": "ATOM",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "aster",
+      "pair": "XRP",
+      "rate": -7.195e-05,
+      "interval_hours": 8.0,
+      "apr": -0.07878525
+    },
+    {
+      "venue": "aster",
+      "pair": "LINK",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "aster",
+      "pair": "NEAR",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "aster",
+      "pair": "AAVE",
+      "rate": 1.262e-05,
+      "interval_hours": 8.0,
+      "apr": 0.013818899999999999
+    },
+    {
+      "venue": "aster",
+      "pair": "WIF",
+      "rate": 5e-05,
+      "interval_hours": 4.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "aster",
+      "pair": "BTC",
+      "rate": 9.559e-05,
+      "interval_hours": 8.0,
+      "apr": 0.10467105
+    },
+    {
+      "venue": "aster",
+      "pair": "SOL",
+      "rate": 5.3e-06,
+      "interval_hours": 8.0,
+      "apr": 0.0058035000000000005
+    },
+    {
+      "venue": "aster",
+      "pair": "APT",
+      "rate": 1.538e-05,
+      "interval_hours": 8.0,
+      "apr": 0.016841099999999998
+    },
+    {
+      "venue": "aster",
+      "pair": "AVAX",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "aster",
+      "pair": "UNI",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "aster",
+      "pair": "BNB",
+      "rate": 0.0001434,
+      "interval_hours": 8.0,
+      "apr": 0.157023
+    },
+    {
+      "venue": "aster",
+      "pair": "DOGE",
+      "rate": 6.247e-05,
+      "interval_hours": 8.0,
+      "apr": 0.06840465
+    },
+    {
+      "venue": "aster",
+      "pair": "OP",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "aster",
+      "pair": "ENA",
+      "rate": 5e-05,
+      "interval_hours": 4.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "aster",
+      "pair": "ADA",
+      "rate": -1.541e-05,
+      "interval_hours": 8.0,
+      "apr": -0.01687395
+    },
+    {
+      "venue": "aster",
+      "pair": "JTO",
+      "rate": 5e-05,
+      "interval_hours": 4.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "aster",
+      "pair": "ARB",
+      "rate": 2.993e-05,
+      "interval_hours": 8.0,
+      "apr": 0.03277335
+    },
+    {
+      "venue": "extended",
+      "pair": "ENA",
+      "rate": 1.3e-05,
+      "interval_hours": 1,
+      "apr": 0.11388
+    },
+    {
+      "venue": "extended",
+      "pair": "XRP",
+      "rate": 1.3e-05,
+      "interval_hours": 1,
+      "apr": 0.11388
+    },
+    {
+      "venue": "extended",
+      "pair": "AAVE",
+      "rate": 1.3e-05,
+      "interval_hours": 1,
+      "apr": 0.11388
+    },
+    {
+      "venue": "extended",
+      "pair": "OP",
+      "rate": 1.3e-05,
+      "interval_hours": 1,
+      "apr": 0.11388
+    },
+    {
+      "venue": "extended",
+      "pair": "ATOM",
+      "rate": 1.3e-05,
+      "interval_hours": 1,
+      "apr": 0.11388
+    },
+    {
+      "venue": "extended",
+      "pair": "BNB",
+      "rate": 1.3e-05,
+      "interval_hours": 1,
+      "apr": 0.11388
+    },
+    {
+      "venue": "extended",
+      "pair": "RENDER",
+      "rate": -3e-05,
+      "interval_hours": 1,
+      "apr": -0.26280000000000003
+    },
+    {
+      "venue": "extended",
+      "pair": "LINK",
+      "rate": 1.3e-05,
+      "interval_hours": 1,
+      "apr": 0.11388
+    },
+    {
+      "venue": "extended",
+      "pair": "WIF",
+      "rate": 1.3e-05,
+      "interval_hours": 1,
+      "apr": 0.11388
+    },
+    {
+      "venue": "extended",
+      "pair": "JTO",
+      "rate": 1.3e-05,
+      "interval_hours": 1,
+      "apr": 0.11388
+    },
+    {
+      "venue": "extended",
+      "pair": "BTC",
+      "rate": 1.3e-05,
+      "interval_hours": 1,
+      "apr": 0.11388
+    },
+    {
+      "venue": "extended",
+      "pair": "INJ",
+      "rate": -5e-06,
+      "interval_hours": 1,
+      "apr": -0.043800000000000006
+    },
+    {
+      "venue": "extended",
+      "pair": "ADA",
+      "rate": 1.3e-05,
+      "interval_hours": 1,
+      "apr": 0.11388
+    },
+    {
+      "venue": "extended",
+      "pair": "ARB",
+      "rate": -3e-06,
+      "interval_hours": 1,
+      "apr": -0.02628
+    },
+    {
+      "venue": "extended",
+      "pair": "AVAX",
+      "rate": 1.3e-05,
+      "interval_hours": 1,
+      "apr": 0.11388
+    },
+    {
+      "venue": "extended",
+      "pair": "APT",
+      "rate": -1.8e-05,
+      "interval_hours": 1,
+      "apr": -0.15768000000000001
+    },
+    {
+      "venue": "extended",
+      "pair": "SOL",
+      "rate": 1.3e-05,
+      "interval_hours": 1,
+      "apr": 0.11388
+    },
+    {
+      "venue": "extended",
+      "pair": "FIL",
+      "rate": -1.4e-05,
+      "interval_hours": 1,
+      "apr": -0.12264
+    },
+    {
+      "venue": "extended",
+      "pair": "STX",
+      "rate": 1.3e-05,
+      "interval_hours": 1,
+      "apr": 0.11388
+    },
+    {
+      "venue": "extended",
+      "pair": "ETH",
+      "rate": 1.3e-05,
+      "interval_hours": 1,
+      "apr": 0.11388
+    },
+    {
+      "venue": "extended",
+      "pair": "NEAR",
+      "rate": 1.3e-05,
+      "interval_hours": 1,
+      "apr": 0.11388
+    },
+    {
+      "venue": "extended",
+      "pair": "DOT",
+      "rate": 5e-06,
+      "interval_hours": 1,
+      "apr": 0.043800000000000006
+    },
+    {
+      "venue": "extended",
+      "pair": "PEPE",
+      "rate": -1.1e-05,
+      "interval_hours": 1,
+      "apr": -0.09636
+    },
+    {
+      "venue": "extended",
+      "pair": "SEI",
+      "rate": 8e-06,
+      "interval_hours": 1,
+      "apr": 0.07008
+    },
+    {
+      "venue": "extended",
+      "pair": "SUI",
+      "rate": 1.3e-05,
+      "interval_hours": 1,
+      "apr": 0.11388
+    },
+    {
+      "venue": "extended",
+      "pair": "TIA",
+      "rate": -5.8e-05,
+      "interval_hours": 1,
+      "apr": -0.50808
+    },
+    {
+      "venue": "extended",
+      "pair": "UNI",
+      "rate": 1.3e-05,
+      "interval_hours": 1,
+      "apr": 0.11388
+    },
+    {
+      "venue": "extended",
+      "pair": "PENDLE",
+      "rate": 1.3e-05,
+      "interval_hours": 1,
+      "apr": 0.11388
+    },
+    {
+      "venue": "extended",
+      "pair": "DOGE",
+      "rate": 1.3e-05,
+      "interval_hours": 1,
+      "apr": 0.11388
+    },
+    {
+      "venue": "backpack",
+      "pair": "ADA",
+      "rate": -1.0942699270122512e-05,
+      "interval_hours": 1.0,
+      "apr": -0.0958580456062732
+    },
+    {
+      "venue": "backpack",
+      "pair": "SOL",
+      "rate": 1.25e-05,
+      "interval_hours": 1.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "backpack",
+      "pair": "DOT",
+      "rate": -2.527169220601914e-05,
+      "interval_hours": 1.0,
+      "apr": -0.22138002372472768
+    },
+    {
+      "venue": "backpack",
+      "pair": "SEI",
+      "rate": 1.25e-05,
+      "interval_hours": 1.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "backpack",
+      "pair": "LINK",
+      "rate": 1.25e-05,
+      "interval_hours": 1.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "backpack",
+      "pair": "UNI",
+      "rate": 1.25e-05,
+      "interval_hours": 1.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "backpack",
+      "pair": "ETH",
+      "rate": 9.867680498970754e-06,
+      "interval_hours": 1.0,
+      "apr": 0.08644088117098381
+    },
+    {
+      "venue": "backpack",
+      "pair": "OP",
+      "rate": -3.476009718537967e-05,
+      "interval_hours": 1.0,
+      "apr": -0.3044984513439259
+    },
+    {
+      "venue": "backpack",
+      "pair": "APT",
+      "rate": 1.25e-05,
+      "interval_hours": 1.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "backpack",
+      "pair": "AAVE",
+      "rate": 1.25e-05,
+      "interval_hours": 1.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "backpack",
+      "pair": "TIA",
+      "rate": 1.25e-05,
+      "interval_hours": 1.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "backpack",
+      "pair": "ENA",
+      "rate": 1.25e-05,
+      "interval_hours": 1.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "backpack",
+      "pair": "SUI",
+      "rate": -5.134165568098652e-06,
+      "interval_hours": 1.0,
+      "apr": -0.04497529037654419
+    },
+    {
+      "venue": "backpack",
+      "pair": "XRP",
+      "rate": 1.25e-05,
+      "interval_hours": 1.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "backpack",
+      "pair": "BNB",
+      "rate": 1.25e-05,
+      "interval_hours": 1.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "backpack",
+      "pair": "BTC",
+      "rate": 1.25e-05,
+      "interval_hours": 1.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "backpack",
+      "pair": "AVAX",
+      "rate": 1.25e-05,
+      "interval_hours": 1.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "backpack",
+      "pair": "DOGE",
+      "rate": 1.25e-05,
+      "interval_hours": 1.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "backpack",
+      "pair": "PEPE",
+      "rate": 1.25e-05,
+      "interval_hours": 1.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "backpack",
+      "pair": "PENDLE",
+      "rate": 1.25e-05,
+      "interval_hours": 1.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "backpack",
+      "pair": "NEAR",
+      "rate": 1.25e-05,
+      "interval_hours": 1.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "backpack",
+      "pair": "WIF",
+      "rate": 1.9984119701551284e-05,
+      "interval_hours": 1.0,
+      "apr": 0.17506088858558924
+    },
+    {
+      "venue": "backpack",
+      "pair": "JTO",
+      "rate": 1.25e-05,
+      "interval_hours": 1.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "backpack",
+      "pair": "ARB",
+      "rate": 1.25e-05,
+      "interval_hours": 1.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "pacifica",
+      "pair": "ETH",
+      "rate": 4.6e-07,
+      "interval_hours": 1,
+      "apr": 0.0040295999999999995
+    },
+    {
+      "venue": "pacifica",
+      "pair": "BTC",
+      "rate": 9.24e-06,
+      "interval_hours": 1,
+      "apr": 0.0809424
+    },
+    {
+      "venue": "pacifica",
+      "pair": "SOL",
+      "rate": 4.89e-06,
+      "interval_hours": 1,
+      "apr": 0.0428364
+    },
+    {
+      "venue": "pacifica",
+      "pair": "XRP",
+      "rate": -1.121e-05,
+      "interval_hours": 1,
+      "apr": -0.0981996
+    },
+    {
+      "venue": "pacifica",
+      "pair": "DOGE",
+      "rate": 1.25e-05,
+      "interval_hours": 1,
+      "apr": 0.1095
+    },
+    {
+      "venue": "pacifica",
+      "pair": "ENA",
+      "rate": 1.25e-05,
+      "interval_hours": 1,
+      "apr": 0.1095
+    },
+    {
+      "venue": "pacifica",
+      "pair": "BNB",
+      "rate": 1.25e-05,
+      "interval_hours": 1,
+      "apr": 0.1095
+    },
+    {
+      "venue": "pacifica",
+      "pair": "SUI",
+      "rate": 1.25e-05,
+      "interval_hours": 1,
+      "apr": 0.1095
+    },
+    {
+      "venue": "pacifica",
+      "pair": "AAVE",
+      "rate": 1.81e-06,
+      "interval_hours": 1,
+      "apr": 0.0158556
+    },
+    {
+      "venue": "pacifica",
+      "pair": "LINK",
+      "rate": 1.25e-05,
+      "interval_hours": 1,
+      "apr": 0.1095
+    },
+    {
+      "venue": "pacifica",
+      "pair": "PEPE",
+      "rate": 1.25e-05,
+      "interval_hours": 1,
+      "apr": 0.1095
+    },
+    {
+      "venue": "pacifica",
+      "pair": "UNI",
+      "rate": 1.25e-05,
+      "interval_hours": 1,
+      "apr": 0.1095
+    },
+    {
+      "venue": "pacifica",
+      "pair": "AVAX",
+      "rate": 1.25e-05,
+      "interval_hours": 1,
+      "apr": 0.1095
+    },
+    {
+      "venue": "pacifica",
+      "pair": "NEAR",
+      "rate": 1.25e-05,
+      "interval_hours": 1,
+      "apr": 0.1095
+    },
+    {
+      "venue": "pacifica",
+      "pair": "ADA",
+      "rate": 1.25e-05,
+      "interval_hours": 1,
+      "apr": 0.1095
+    },
+    {
+      "venue": "pacifica",
+      "pair": "ARB",
+      "rate": 1.25e-05,
+      "interval_hours": 1,
+      "apr": 0.1095
+    },
+    {
+      "venue": "pacifica",
+      "pair": "WIF",
+      "rate": 1.25e-05,
+      "interval_hours": 1,
+      "apr": 0.1095
+    },
+    {
+      "venue": "phemex",
+      "pair": "RENDER",
+      "rate": -0.00068882,
+      "interval_hours": 8.0,
+      "apr": -0.7542579
+    },
+    {
+      "venue": "phemex",
+      "pair": "ENA",
+      "rate": 5e-05,
+      "interval_hours": 4.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "phemex",
+      "pair": "WIF",
+      "rate": 5e-05,
+      "interval_hours": 4.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "phemex",
+      "pair": "PENDLE",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "phemex",
+      "pair": "SUI",
+      "rate": -0.00033381,
+      "interval_hours": 8.0,
+      "apr": -0.36552195
+    },
+    {
+      "venue": "phemex",
+      "pair": "ARB",
+      "rate": -2.369e-05,
+      "interval_hours": 8.0,
+      "apr": -0.02594055
+    },
+    {
+      "venue": "phemex",
+      "pair": "AAVE",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "phemex",
+      "pair": "INJ",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "phemex",
+      "pair": "NEAR",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "phemex",
+      "pair": "AVAX",
+      "rate": 8.45e-06,
+      "interval_hours": 8.0,
+      "apr": 0.00925275
+    },
+    {
+      "venue": "phemex",
+      "pair": "FIL",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "phemex",
+      "pair": "BNB",
+      "rate": 9.549e-05,
+      "interval_hours": 8.0,
+      "apr": 0.10456154999999999
+    },
+    {
+      "venue": "phemex",
+      "pair": "DOGE",
+      "rate": 3.95e-05,
+      "interval_hours": 8.0,
+      "apr": 0.0432525
+    },
+    {
+      "venue": "phemex",
+      "pair": "ATOM",
+      "rate": 3.636e-05,
+      "interval_hours": 8.0,
+      "apr": 0.039814199999999994
+    },
+    {
+      "venue": "phemex",
+      "pair": "LINK",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "phemex",
+      "pair": "DOT",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "phemex",
+      "pair": "UNI",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "phemex",
+      "pair": "SOL",
+      "rate": 6.838e-05,
+      "interval_hours": 8.0,
+      "apr": 0.0748761
+    },
+    {
+      "venue": "phemex",
+      "pair": "ADA",
+      "rate": 1.085e-05,
+      "interval_hours": 8.0,
+      "apr": 0.011880749999999999
+    },
+    {
+      "venue": "phemex",
+      "pair": "XRP",
+      "rate": 1.616e-05,
+      "interval_hours": 8.0,
+      "apr": 0.0176952
+    },
+    {
+      "venue": "phemex",
+      "pair": "ETH",
+      "rate": -6.638e-05,
+      "interval_hours": 8.0,
+      "apr": -0.0726861
+    },
+    {
+      "venue": "phemex",
+      "pair": "BTC",
+      "rate": -2.446e-05,
+      "interval_hours": 8.0,
+      "apr": -0.0267837
+    },
+    {
+      "venue": "orderly",
+      "pair": "SEI",
+      "rate": 7.578e-05,
+      "interval_hours": 8.0,
+      "apr": 0.0829791
+    },
+    {
+      "venue": "orderly",
+      "pair": "ENA",
+      "rate": 4.706e-05,
+      "interval_hours": 4.0,
+      "apr": 0.1030614
+    },
+    {
+      "venue": "orderly",
+      "pair": "XRP",
+      "rate": -1.096e-05,
+      "interval_hours": 8.0,
+      "apr": -0.0120012
+    },
+    {
+      "venue": "orderly",
+      "pair": "BTC",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "orderly",
+      "pair": "TIA",
+      "rate": 4.48e-06,
+      "interval_hours": 4.0,
+      "apr": 0.0098112
+    },
+    {
+      "venue": "orderly",
+      "pair": "BNB",
+      "rate": 0.0,
+      "interval_hours": 8.0,
+      "apr": 0.0
+    },
+    {
+      "venue": "orderly",
+      "pair": "UNI",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "orderly",
+      "pair": "LINK",
+      "rate": 9.855e-05,
+      "interval_hours": 8.0,
+      "apr": 0.10791225
+    },
+    {
+      "venue": "orderly",
+      "pair": "SUI",
+      "rate": -6.254e-05,
+      "interval_hours": 8.0,
+      "apr": -0.0684813
+    },
+    {
+      "venue": "orderly",
+      "pair": "SOL",
+      "rate": -3.324e-05,
+      "interval_hours": 8.0,
+      "apr": -0.0363978
+    },
+    {
+      "venue": "orderly",
+      "pair": "WIF",
+      "rate": 4.092e-05,
+      "interval_hours": 4.0,
+      "apr": 0.08961480000000001
+    },
+    {
+      "venue": "orderly",
+      "pair": "PEPE",
+      "rate": -0.00023529,
+      "interval_hours": 8.0,
+      "apr": -0.25764255
+    },
+    {
+      "venue": "orderly",
+      "pair": "OP",
+      "rate": -1.139e-05,
+      "interval_hours": 8.0,
+      "apr": -0.01247205
+    },
+    {
+      "venue": "orderly",
+      "pair": "AAVE",
+      "rate": -0.00011759,
+      "interval_hours": 8.0,
+      "apr": -0.12876105000000002
+    },
+    {
+      "venue": "orderly",
+      "pair": "PENDLE",
+      "rate": -5.231e-05,
+      "interval_hours": 8.0,
+      "apr": -0.057279449999999996
+    },
+    {
+      "venue": "orderly",
+      "pair": "ETH",
+      "rate": 3.375e-05,
+      "interval_hours": 8.0,
+      "apr": 0.03695625
+    },
+    {
+      "venue": "orderly",
+      "pair": "NEAR",
+      "rate": 9.5e-05,
+      "interval_hours": 8.0,
+      "apr": 0.104025
+    },
+    {
+      "venue": "orderly",
+      "pair": "DOT",
+      "rate": 0.0001,
+      "interval_hours": 8.0,
+      "apr": 0.1095
+    },
+    {
+      "venue": "orderly",
+      "pair": "AVAX",
+      "rate": 4.319e-05,
+      "interval_hours": 8.0,
+      "apr": 0.047293049999999996
+    },
+    {
+      "venue": "orderly",
+      "pair": "DOGE",
+      "rate": 1.314e-05,
+      "interval_hours": 8.0,
+      "apr": 0.0143883
+    },
+    {
+      "venue": "orderly",
+      "pair": "INJ",
+      "rate": -0.00034744,
+      "interval_hours": 8.0,
+      "apr": -0.38044680000000003
+    },
+    {
+      "venue": "orderly",
+      "pair": "ARB",
+      "rate": 7.381e-05,
+      "interval_hours": 8.0,
+      "apr": 0.08082195
+    },
+    {
+      "venue": "blofin",
+      "pair": "ARB",
+      "rate": -4.430706363311002e-05,
+      "interval_hours": 8.0,
+      "apr": -0.04851623467825547
+    },
+    {
+      "venue": "blofin",
+      "pair": "XRP",
+      "rate": -2.4415999999999998e-05,
+      "interval_hours": 8.0,
+      "apr": -0.02673552
+    },
+    {
+      "venue": "blofin",
+      "pair": "RENDER",
+      "rate": -0.00013664735771618325,
+      "interval_hours": 4.0,
+      "apr": -0.2992577133984413
+    },
+    {
+      "venue": "blofin",
+      "pair": "APT",
+      "rate": -0.00017108404934366645,
+      "interval_hours": 8.0,
+      "apr": -0.18733703403131477
+    },
+    {
+      "venue": "blofin",
+      "pair": "STX",
+      "rate": 7.188669586905369e-05,
+      "interval_hours": 8.0,
+      "apr": 0.07871593197661379
+    },
+    {
+      "venue": "blofin",
+      "pair": "ADA",
+      "rate": -3.4620549867111064e-06,
+      "interval_hours": 8.0,
+      "apr": -0.0037909502104486615
+    },
+    {
+      "venue": "blofin",
+      "pair": "DOGE",
+      "rate": 9.2885e-05,
+      "interval_hours": 8.0,
+      "apr": 0.101709075
+    },
+    {
+      "venue": "blofin",
+      "pair": "ETH",
+      "rate": -1.3139e-05,
+      "interval_hours": 8.0,
+      "apr": -0.014387205
+    },
+    {
+      "venue": "blofin",
+      "pair": "ATOM",
+      "rate": 7.336881972551757e-05,
+      "interval_hours": 8.0,
+      "apr": 0.08033885759944175
+    },
+    {
+      "venue": "blofin",
+      "pair": "SOL",
+      "rate": 5.6927e-05,
+      "interval_hours": 8.0,
+      "apr": 0.062335065
+    },
+    {
+      "venue": "blofin",
+      "pair": "PEPE",
+      "rate": -3.729682468082911e-05,
+      "interval_hours": 8.0,
+      "apr": -0.04084002302550788
+    },
+    {
+      "venue": "blofin",
+      "pair": "NEAR",
+      "rate": 0.00013000000000000002,
+      "interval_hours": 8.0,
+      "apr": 0.14235
+    },
+    {
+      "venue": "blofin",
+      "pair": "AVAX",
+      "rate": -1.4035e-05,
+      "interval_hours": 8.0,
+      "apr": -0.015368325
+    },
+    {
+      "venue": "blofin",
+      "pair": "UNI",
+      "rate": 0.00013000000000000002,
+      "interval_hours": 8.0,
+      "apr": 0.14235
+    },
+    {
+      "venue": "blofin",
+      "pair": "TIA",
+      "rate": 8.30391781688852e-05,
+      "interval_hours": 4.0,
+      "apr": 0.1818558001898586
+    },
+    {
+      "venue": "blofin",
+      "pair": "WIF",
+      "rate": 4.938156795680002e-05,
+      "interval_hours": 4.0,
+      "apr": 0.10814563382539204
+    },
+    {
+      "venue": "blofin",
+      "pair": "BTC",
+      "rate": 6.2621e-05,
+      "interval_hours": 8.0,
+      "apr": 0.068569995
+    },
+    {
+      "venue": "blofin",
+      "pair": "JTO",
+      "rate": 2.632392200616151e-05,
+      "interval_hours": 4.0,
+      "apr": 0.05764938919349371
+    },
+    {
+      "venue": "blofin",
+      "pair": "SUI",
+      "rate": -0.000172991,
+      "interval_hours": 8.0,
+      "apr": -0.189425145
+    },
+    {
+      "venue": "blofin",
+      "pair": "ENA",
+      "rate": 6.500000000000001e-05,
+      "interval_hours": 4.0,
+      "apr": 0.14235
+    },
+    {
+      "venue": "blofin",
+      "pair": "INJ",
+      "rate": -2.5746e-05,
+      "interval_hours": 8.0,
+      "apr": -0.02819187
+    },
+    {
+      "venue": "blofin",
+      "pair": "DOT",
+      "rate": 6.239328108387872e-05,
+      "interval_hours": 8.0,
+      "apr": 0.0683206427868472
+    },
+    {
+      "venue": "blofin",
+      "pair": "PENDLE",
+      "rate": 9.247520597404552e-05,
+      "interval_hours": 8.0,
+      "apr": 0.10126035054157984
+    },
+    {
+      "venue": "blofin",
+      "pair": "BNB",
+      "rate": 7.8351e-05,
+      "interval_hours": 8.0,
+      "apr": 0.085794345
+    },
+    {
+      "venue": "blofin",
+      "pair": "LINK",
+      "rate": 0.00013000000000000002,
+      "interval_hours": 8.0,
+      "apr": 0.14235
+    },
+    {
+      "venue": "blofin",
+      "pair": "SEI",
+      "rate": 7.995252225558143e-05,
+      "interval_hours": 8.0,
+      "apr": 0.08754801186986166
+    },
+    {
+      "venue": "blofin",
+      "pair": "AAVE",
+      "rate": 8.723000000000001e-06,
+      "interval_hours": 8.0,
+      "apr": 0.009551685
+    },
+    {
+      "venue": "blofin",
+      "pair": "FIL",
+      "rate": -7.654499999999999e-05,
+      "interval_hours": 8.0,
+      "apr": -0.083816775
+    },
+    {
+      "venue": "blofin",
+      "pair": "OP",
+      "rate": 0.00012495675526436688,
+      "interval_hours": 8.0,
+      "apr": 0.13682764701448172
+    }
+  ],
+  "opportunities": [
+    {
+      "pair": "ATOM",
+      "long": "htx",
+      "short": "extended",
+      "spread_apr": 0.9084546100047477,
+      "round_trip_cost": 0.0018999999999999998,
+      "breakeven_days": 0.7633843148160981
+    },
+    {
+      "pair": "RENDER",
+      "long": "phemex",
+      "short": "bybit",
+      "spread_apr": 0.8637579000000001,
+      "round_trip_cost": 0.0023,
+      "breakeven_days": 0.9719158574410721
+    },
+    {
+      "pair": "FIL",
+      "long": "lighter",
+      "short": "htx",
+      "spread_apr": 0.7402200000000001,
+      "round_trip_cost": 0.0012,
+      "breakeven_days": 0.5917159763313609
+    },
+    {
+      "pair": "TIA",
+      "long": "extended",
+      "short": "blofin",
+      "spread_apr": 0.6899358001898586,
+      "round_trip_cost": 0.0018999999999999998,
+      "breakeven_days": 1.0051659876312558
+    },
+    {
+      "pair": "AAVE",
+      "long": "lighter",
+      "short": "extended",
+      "spread_apr": 0.5694,
+      "round_trip_cost": 0.0007,
+      "breakeven_days": 0.44871794871794873
+    },
+    {
+      "pair": "INJ",
+      "long": "orderly",
+      "short": "bybit",
+      "spread_apr": 0.4899468,
+      "round_trip_cost": 0.0017000000000000001,
+      "breakeven_days": 1.266464032421479
+    },
+    {
+      "pair": "SUI",
+      "long": "phemex",
+      "short": "extended",
+      "spread_apr": 0.47940194999999997,
+      "round_trip_cost": 0.0018999999999999998,
+      "breakeven_days": 1.4465940324189335
+    },
+    {
+      "pair": "OP",
+      "long": "backpack",
+      "short": "blofin",
+      "spread_apr": 0.44132609835840764,
+      "round_trip_cost": 0.0021999999999999997,
+      "breakeven_days": 1.8195162329780719
+    },
+    {
+      "pair": "ARB",
+      "long": "lighter",
+      "short": "hyperliquid",
+      "spread_apr": 0.4161,
+      "round_trip_cost": 0.0007,
+      "breakeven_days": 0.6140350877192982
+    },
+    {
+      "pair": "APT",
+      "long": "kucoin",
+      "short": "hyperliquid",
+      "spread_apr": 0.390915,
+      "round_trip_cost": 0.0018999999999999998,
+      "breakeven_days": 1.7740429505135384
+    },
+    {
+      "pair": "PEPE",
+      "long": "orderly",
+      "short": "backpack",
+      "spread_apr": 0.36714255,
+      "round_trip_cost": 0.0015999999999999999,
+      "breakeven_days": 1.5906628093093538
+    },
+    {
+      "pair": "DOT",
+      "long": "backpack",
+      "short": "bybit",
+      "spread_apr": 0.3308800237247277,
+      "round_trip_cost": 0.0021000000000000003,
+      "breakeven_days": 2.3165496404753707
+    },
+    {
+      "pair": "ETH",
+      "long": "bitget",
+      "short": "extended",
+      "spread_apr": 0.28251,
+      "round_trip_cost": 0.0018999999999999998,
+      "breakeven_days": 2.454780361757106
+    },
+    {
+      "pair": "XRP",
+      "long": "bybit",
+      "short": "extended",
+      "spread_apr": 0.24851025,
+      "round_trip_cost": 0.0018,
+      "breakeven_days": 2.6437541308658297
+    },
+    {
+      "pair": "ADA",
+      "long": "kucoin",
+      "short": "extended",
+      "spread_apr": 0.22776,
+      "round_trip_cost": 0.0018999999999999998,
+      "breakeven_days": 3.0448717948717947
+    },
+    {
+      "pair": "AVAX",
+      "long": "hyperliquid",
+      "short": "extended",
+      "spread_apr": 0.225376404,
+      "round_trip_cost": 0.0014,
+      "breakeven_days": 2.267318099546925
+    },
+    {
+      "pair": "PENDLE",
+      "long": "orderly",
+      "short": "extended",
+      "spread_apr": 0.17115945,
+      "round_trip_cost": 0.0013,
+      "breakeven_days": 2.7722687821209986
+    },
+    {
+      "pair": "BTC",
+      "long": "lighter",
+      "short": "extended",
+      "spread_apr": 0.16643999999999998,
+      "round_trip_cost": 0.0007,
+      "breakeven_days": 1.535087719298246
+    },
+    {
+      "pair": "ENA",
+      "long": "gate",
+      "short": "blofin",
+      "spread_apr": 0.16162200000000002,
+      "round_trip_cost": 0.0021999999999999997,
+      "breakeven_days": 4.968383017163504
+    },
+    {
+      "pair": "BNB",
+      "long": "htx",
+      "short": "aster",
+      "spread_apr": 0.157023,
+      "round_trip_cost": 0.002,
+      "breakeven_days": 4.6490004649000465
+    },
+    {
+      "pair": "SOL",
+      "long": "orderly",
+      "short": "extended",
+      "spread_apr": 0.1502778,
+      "round_trip_cost": 0.0013,
+      "breakeven_days": 3.157485669872729
+    },
+    {
+      "pair": "LINK",
+      "long": "gate",
+      "short": "blofin",
+      "spread_apr": 0.1435545,
+      "round_trip_cost": 0.0021999999999999997,
+      "breakeven_days": 5.593694380879734
+    },
+    {
+      "pair": "NEAR",
+      "long": "dydx",
+      "short": "blofin",
+      "spread_apr": 0.14235,
+      "round_trip_cost": 0.0021999999999999997,
+      "breakeven_days": 5.6410256410256405
+    },
+    {
+      "pair": "UNI",
+      "long": "dydx",
+      "short": "blofin",
+      "spread_apr": 0.14235,
+      "round_trip_cost": 0.0021999999999999997,
+      "breakeven_days": 5.6410256410256405
+    },
+    {
+      "pair": "DOGE",
+      "long": "kucoin",
+      "short": "extended",
+      "spread_apr": 0.12702,
+      "round_trip_cost": 0.0018999999999999998,
+      "breakeven_days": 5.459770114942528
+    },
+    {
+      "pair": "SEI",
+      "long": "dydx",
+      "short": "hyperliquid",
+      "spread_apr": 0.09050596153846155,
+      "round_trip_cost": 0.0017000000000000001,
+      "breakeven_days": 6.855901969908484
+    },
+    {
+      "pair": "WIF",
+      "long": "orderly",
+      "short": "backpack",
+      "spread_apr": 0.08544608858558923,
+      "round_trip_cost": 0.0015999999999999999,
+      "breakeven_days": 6.834718939943302
+    },
+    {
+      "pair": "JTO",
+      "long": "blofin",
+      "short": "extended",
+      "spread_apr": 0.056230610806506286,
+      "round_trip_cost": 0.0018999999999999998,
+      "breakeven_days": 12.333140082479009
+    },
+    {
+      "pair": "STX",
+      "long": "blofin",
+      "short": "extended",
+      "spread_apr": 0.0351640680233862,
+      "round_trip_cost": 0.0018999999999999998,
+      "breakeven_days": 19.721836493399486
+    }
+  ]
+}

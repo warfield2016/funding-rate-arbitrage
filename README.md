@@ -2,9 +2,12 @@
 
 Finds cross-exchange funding rate spreads on perpetual futures and shows how long each one has to last to pay back trading fees.
 
-Covers Binance, Bybit, Gate, Bitget, MEXC, Hyperliquid and Paradex. Uses public endpoints only, so no API keys or accounts are needed.
+Covers 18 exchanges, using public endpoints only. No API keys or accounts are needed.
 
-**Live site: https://warfield2016.github.io/funding-rate-arbitrage/** (six exchanges; MEXC does not allow browser requests)
+- **Centralized:** Binance, Bybit, Gate, Bitget, MEXC, KuCoin, HTX, Phemex, BloFin
+- **Decentralized or hybrid:** Hyperliquid, Paradex, dYdX, Lighter, Aster, Extended, Backpack, Pacifica, Orderly
+
+**Live site: https://warfield2016.github.io/funding-rate-arbitrage/** (11 exchanges live in the browser, plus a saved scan of all 18; the other seven do not allow browser requests)
 
 ## The idea
 
@@ -12,7 +15,7 @@ Perpetual futures charge a periodic funding fee between longs and shorts. When t
 
 Two things make the raw numbers misleading, and this tool handles both:
 
-- **Different payment schedules.** Hyperliquid pays hourly, most exchanges every 4 or 8 hours. Rates are converted to APR before they are compared.
+- **Different payment schedules.** Some exchanges pay every hour, others every 2, 4 or 8, and it can differ per coin. The tool reads each schedule from the exchange where it is published, and rates are converted to APR before they are compared.
 - **Fees.** You pay taker fees four times (open and close, two legs). The tool reports break-even days, not just the headline spread.
 
 ## Run it
@@ -23,12 +26,12 @@ python -m fundingarb
 ```
 
 ```
-2026-12-15 06:48 UTC | 189 rates | 7 venues
+2026-12-15 11:25 UTC | 462 rates | 18 venues
 
 PAIR    LONG               APR   SHORT              APR    SPREAD   BREAKEVEN   NET 30D
-INJ     mexc           -49.71%   bybit            3.36%    53.08%        1.6d     4.13%
-PEPE    hyperliquid    -47.69%   bybit            3.13%    50.82%        1.3d     4.00%
-TIA     gate           -32.19%   hyperliquid     10.95%    43.14%        1.4d     3.38%
+ATOM    htx            -79.46%   extended        11.39%    90.85%        0.8d     7.28%
+RENDER  phemex         -75.43%   bybit           10.95%    86.38%        1.0d     6.87%
+FIL     lighter        -63.07%   htx             10.95%    74.02%        0.6d     5.96%
 ```
 
 Options:
@@ -39,12 +42,12 @@ Options:
 | `--min-apr X` | Hide spreads below X percent APR |
 | `--hold-days N` | Holding period for the net return column |
 | `--pairs BTC ETH` | Scan specific symbols |
-| `--json FILE` | Save the full snapshot ([example](examples/snapshot.json)) |
+| `--json FILE` | Save the full snapshot ([example](docs/snapshot.json)) |
 
 ## How it works
 
 ```
-venues.py     query 5 endpoints in parallel, normalize symbols and intervals
+venues.py     query 16 sources in parallel, normalize symbols and intervals
 analysis.py   widest long/short pair per symbol, per-venue statistics
 models.py     APR conversion, fees, break-even and net return
 ```
@@ -60,6 +63,6 @@ pip install -e ".[dev]" && pytest
 - One snapshot in time. Funding moves quickly, and a wide spread often closes within hours.
 - Rates are the current or predicted values, not settled payments.
 - Slippage, margin requirements, liquidation risk and transfer costs are not modeled.
-- Fees are base-tier taker rates set in `models.py`. Edit them to match your account.
+- Fees are base-tier taker rates set in `models.py`. Edit them to match your account. Orderly is a shared order book, and the apps built on it add their own fee.
 
 This is a research tool. It does not place trades, and it is not financial advice.
