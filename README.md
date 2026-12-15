@@ -4,6 +4,8 @@ Finds cross-exchange funding rate spreads on perpetual futures and shows how lon
 
 Covers Binance, Bybit, Gate, Bitget, MEXC, Hyperliquid and Paradex. Uses public endpoints only, so no API keys or accounts are needed.
 
+**Live site: https://warfield2016.github.io/funding-rate-arbitrage/** (six exchanges; MEXC does not allow browser requests)
+
 ## The idea
 
 Perpetual futures charge a periodic funding fee between longs and shorts. When two exchanges disagree on that fee, you can go long where funding is low and short where it is high. Price moves cancel out and the difference in funding is the return.
