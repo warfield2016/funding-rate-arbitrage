@@ -1,0 +1,20 @@
+[project]
+name = "fundingarb"
+version = "0.1.0"
+description = "Cross-exchange perpetual funding rate analyzer"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["aiohttp>=3.9"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+fundingarb = "fundingarb.__main__:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["fundingarb"]
