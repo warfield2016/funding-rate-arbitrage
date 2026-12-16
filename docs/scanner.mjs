@@ -100,14 +100,20 @@ async function getJson(url, options) {
   return resp.json();
 }
 
-export async function fetchAll() {
+/** Asks every exchange at once. onAnswer gets the rates so far each time one of them answers. */
+export async function fetchAll(onAnswer) {
   const sources = Object.keys(REQUESTS);
+  const usable = (rates) => rates.filter((r) => PAIRS.includes(r.pair) && Number.isFinite(r.apr));
+  const soFar = [];
   const results = await Promise.allSettled(sources.map(async (source) => {
-    return PARSERS[source](...await Promise.all(REQUESTS[source].map((url) => getJson(url, OPTIONS[source]))));
+    const rates = PARSERS[source](...await Promise.all(REQUESTS[source].map((url) => getJson(url, OPTIONS[source]))));
+    soFar.push(...rates);
+    onAnswer?.(usable(soFar));
+    return rates;
   }));
   const rates = [], failed = [];
   results.forEach((r, i) => (r.status === "fulfilled" ? rates.push(...r.value) : failed.push(sources[i])));
-  return { rates: rates.filter((r) => PAIRS.includes(r.pair) && Number.isFinite(r.apr)), failed };
+  return { rates: usable(rates), failed };
 }
 
 export function findOpportunities(rates) {

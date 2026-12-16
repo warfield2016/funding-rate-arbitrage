@@ -5,34 +5,30 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Funding Rate Scanner</title>
 <meta name="description" content="Live funding rate spreads across 18 perpetual futures exchanges, 11 of them live in the browser, with the days needed to pay back trading fees.">
-<style>
-:root{color-scheme:light dark;--bg:#f7f7f7;--card:#fff;--ink:#191919;--dim:#5c5c5c;--line:#e7e7e7;--accent:#1f6fca}
-@media(prefers-color-scheme:dark){:root{--bg:#101010;--card:#191919;--ink:#efefef;--dim:#a8a8a8;--line:#303030;--accent:#5aa2f2}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
-main{max-width:1000px;margin:0 auto;padding:40px 16px 64px}h1{font-size:30px;line-height:1.2;margin:0 0 8px}h2{font-size:19px;margin:40px 0 8px}
-p{max-width:68ch;margin:0 0 12px}.dim,small{color:var(--dim)}a{color:var(--accent)}
-.bar{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;margin:24px 0 12px}label{display:flex;gap:8px;align-items:center}
-button,input{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 12px}input{width:80px}button{cursor:pointer}button:disabled{opacity:.6;cursor:default}
-:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-.scroll{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:10px}
-table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;white-space:nowrap}th,td{padding:9px 14px;text-align:right;border-bottom:1px solid var(--line)}
-tr:last-child td{border-bottom:0}th{font-size:13px;font-weight:600;color:var(--dim)}th:nth-child(-n+3),td:nth-child(-n+3){text-align:left}td:first-child{font-weight:600}
-.two th:nth-child(3),.two td:nth-child(3){text-align:right}
-</style>
+<meta name="theme-color" content="#0c1830">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
 </head>
-<body><main>
-<h1>Funding Rate Scanner</h1>
-<p>Perpetual futures exchanges charge different funding rates for the same coin. This page finds the widest gap for each coin, then shows how many days the gap must last to pay back trading fees.</p>
-<p class="dim">The scanner covers 18 exchanges. Your browser requests live rates from 11 of them. The other seven refuse requests from web pages, so the <a href="https://github.com/warfield2016/funding-rate-arbitrage">command line version on GitHub</a> covers those too.</p>
-<div class="bar"><button id="refresh">Refresh</button><label>Days held <input id="days" type="number" min="1" max="365" value="30"></label><span id="status" class="dim" role="status">Loading rates…</span></div>
-<div class="scroll"><table><thead><tr><th>Coin</th><th>Long on</th><th>Short on</th><th>Yearly spread</th><th>Days to break even</th><th>Net return</th></tr></thead><tbody id="rows"></tbody></table></div>
-<h2>Full scan of all 18 exchanges</h2>
-<p class="dim" id="scan">A saved result from the command line version.</p>
-<div class="scroll"><table class="two"><thead><tr><th>Exchange</th><th>On this page</th><th>Coins</th><th>Median yearly rate</th><th>Lowest</th><th>Highest</th></tr></thead><tbody id="venues"></tbody></table></div>
-<h2>How it works</h2>
-<p>Exchanges pay funding on different schedules, from every hour to every 8 hours, so each rate is first converted to a simple yearly rate. The scanner goes long where funding is lowest and short where it is highest. Costs are four taker fees: opening and closing both sides.</p>
-<h2>Limits</h2>
-<p>This is one moment in time, and wide spreads often close within hours. Net return assumes the spread holds for the whole period and is measured against the size of one side. Slippage, margin and liquidation risk are not included. This is a research tool. It does not place trades and is not financial advice.</p>
+<body>
+<header class="field">
+<div class="wrap mast"><a class="name" href="./"><svg viewBox="6 6 52 52" aria-hidden="true" fill="currentColor"><path d="M16 23a9 9 0 1 0 8.700 11H38a10 10 0 1 0 0-4H24.700A9 9 0 0 0 16 23zm0 4a5 5 0 1 1 0 10 5 5 0 0 1 0-10z" fill-rule="evenodd"/></svg>Funding Rate Scanner</a><nav><a class="wide" href="#all">All 18 exchanges</a><a href="https://github.com/warfield2016/funding-rate-arbitrage">Code</a></nav></div>
+<div class="wrap hero">
+<h1>The widest funding rate gaps, coin by coin</h1>
+<p class="lede">Perpetual futures exchanges charge different funding rates for the same coin. This page finds the widest gap for each coin, then shows how many days the gap must last to pay back trading fees.</p>
+<div class="gaps wait"><div class="gaps-head"><b>The eight widest gaps now, as yearly rates</b><span>Long on the left exchange, short on the right</span></div>
+<div id="gaps"><div class="gap"></div><div class="gap"></div><div class="gap"></div><div class="gap"></div><div class="gap"></div><div class="gap"></div><div class="gap"></div><div class="gap"></div><div class="axis"></div></div></div>
+</div>
+</header>
+<main class="wrap">
+<section class="sec"><div class="sec-head"><div><h2>Every coin</h2><p id="status" class="dim" role="status">Loading rates…</p></div>
+<div class="controls"><label>Days held <input id="days" type="number" min="1" max="365" value="30"></label><button id="refresh" class="main">Refresh rates</button></div></div>
+<div class="scroll" tabindex="0" role="region" aria-label="Rates for every coin"><table><thead><tr><th>Coin</th><th>Long on</th><th>Short on</th><th>Yearly spread</th><th>Days to break even</th><th>Net return</th></tr></thead><tbody id="rows"></tbody></table></div></section>
+<section class="sec" id="all"><div class="sec-head"><div><h2>Full scan of all 18 exchanges</h2><p class="dim">Your browser requests live rates from 11 exchanges. The other seven refuse requests from web pages, so the <a href="https://github.com/warfield2016/funding-rate-arbitrage">command line version on GitHub</a> covers those too.</p><p class="dim" id="scan">A saved result from the command line version.</p></div></div>
+<div class="scroll" tabindex="0" role="region" aria-label="Rates for each exchange"><table class="two"><thead><tr><th>Exchange</th><th>On this page</th><th>Coins</th><th>Median yearly rate</th><th>Lowest</th><th>Highest</th></tr></thead><tbody id="venues"></tbody></table></div></section>
+<div class="notes"><section><h2>How it works</h2>
+<p>Exchanges pay funding on different schedules, from every hour to every 8 hours, so each rate is first converted to a simple yearly rate. The scanner goes long where funding is lowest and short where it is highest. Costs are four taker fees: opening and closing both sides.</p></section>
+<section><h2>Limits</h2>
+<p>This is one moment in time, and wide spreads often close within hours. Net return assumes the spread holds for the whole period and is measured against the size of one side. Slippage, margin and liquidation risk are not included. This is a research tool. It does not place trades and is not financial advice.</p></section></div>
 </main>
 <script type="module">
 import { fetchAll, findOpportunities, netReturn, TAKER_FEES } from "./scanner.mjs";
@@ -40,20 +36,52 @@ const $ = (id) => document.getElementById(id);
 const NAMES = { mexc: "MEXC", kucoin: "KuCoin", htx: "HTX", dydx: "dYdX", blofin: "BloFin" };
 const name = (v) => NAMES[v] ?? v[0].toUpperCase() + v.slice(1), pct = (x) => (x * 100).toFixed(2) + "%";
 let found = [];
+const el = (tag, text = "", style = {}, cls = "") => { const n = document.createElement(tag); n.textContent = text; Object.assign(n.style, style); if (cls) n.className = cls; return n; };
+
+/** The eight widest gaps on one shared scale: each bar runs from the lowest yearly rate to the highest. */
+function drawGaps() {
+  const top = found.slice(0, 8);
+  if (!top.length) return;
+  const low = Math.min(0, ...top.map((o) => o.long.apr)), high = Math.max(0, ...top.map((o) => o.short.apr));
+  const pad = (high - low) * 0.3, from = low - pad, span = high - low + 2 * pad, at = (v) => `${(100 * (v - from)) / span}%`;
+  const row = (cls, first, rail, last) => { const d = el("div", "", {}, cls), r = el("div", "", {}, "rail"); r.append(...rail); d.append(first, r, last); return d; };
+  const step = [0.05, 0.1, 0.2, 0.25, 0.5, 1, 2, 5].find((s) => (high - low) / s <= 6) ?? 10;
+  const ticks = []; for (let v = Math.ceil(low / step); v <= Math.floor(high / step); v++) ticks.push(v * step);
+  $("gaps").replaceChildren(...top.map((o) => row("gap", el("b", o.pair), [
+    el("u", "", { left: at(0) }),
+    el("i", "", { left: at(o.long.apr), width: `${(100 * o.spread) / span}%` }),
+    el("em", `${name(o.long.venue)} ${pct(o.long.apr)}`, { left: at(o.long.apr) }, "lo"),
+    el("em", `${name(o.short.venue)} ${pct(o.short.apr)}`, { left: at(o.short.apr) }),
+  ], el("span", pct(o.spread)))), row("axis", el("span"), ticks.map((v) => el("span", `${Math.round(v * 100)}%`, { left: at(v) })), el("span")));
+  $("gaps").parentElement.classList.remove("wait");
+}
 function render() {
   const days = Math.min(365, Math.max(1, Number($("days").value) || 30));
+  drawGaps();
   $("rows").replaceChildren(...found.map((o) => {
     const tr = document.createElement("tr");
-    for (const text of [o.pair, `${name(o.long.venue)} ${pct(o.long.apr)}`, `${name(o.short.venue)} ${pct(o.short.apr)}`, pct(o.spread), o.breakevenDays.toFixed(1), pct(netReturn(o, days))])
-      tr.insertCell().textContent = text;
+    tr.insertCell().textContent = o.pair;
+    for (const side of [o.long, o.short]) {
+      const rate = document.createElement("small");
+      rate.textContent = pct(side.apr);
+      tr.insertCell().append(name(side.venue), rate);
+    }
+    for (const text of [pct(o.spread), o.breakevenDays.toFixed(1), pct(netReturn(o, days))]) tr.insertCell().textContent = text;
     return tr;
   }));
 }
 async function load() {
   $("refresh").disabled = true; $("status").textContent = "Loading rates…";
-  const { rates, failed } = await fetchAll();
+  const first = !found.length; // a refresh keeps the old rates on screen until every exchange has answered
+  const { rates, failed } = await fetchAll((soFar) => {
+    if (!first) return;
+    found = findOpportunities(soFar);
+    if (found.length) render();
+    const n = new Set(soFar.map((r) => r.venue)).size;
+    $("status").textContent = `${soFar.length} rates from ${n} exchange${n === 1 ? "" : "s"}, still loading…`;
+  });
   $("refresh").disabled = false;
-  if (!rates.length) { $("status").textContent = "No exchange answered. Check your connection, then refresh."; return; }
+  if (!rates.length) { $("gaps").parentElement.classList.remove("wait"); $("status").textContent = "No exchange answered. Check your connection, then refresh."; return; }
   found = findOpportunities(rates); render();
   const venues = new Set(rates.map((r) => r.venue)).size;
   $("status").textContent = `${rates.length} rates from ${venues} exchanges at ${new Date().toLocaleTimeString()}` + (failed.length ? `. No answer from: ${failed.map(name).join(", ")}` : "");
