@@ -1,5 +1,7 @@
 # Funding Rate Arbitrage Analyzer
 
+[![CI](https://github.com/warfield2016/funding-rate-arbitrage/actions/workflows/ci.yml/badge.svg)](https://github.com/warfield2016/funding-rate-arbitrage/actions/workflows/ci.yml)
+
 Finds cross-exchange funding rate spreads on perpetual futures and shows how long each one has to last to pay back trading fees.
 
 Covers 18 exchanges, using public endpoints only. No API keys or accounts are needed.
