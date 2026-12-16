@@ -9,7 +9,7 @@ Covers 18 exchanges, using public endpoints only. No API keys or accounts are ne
 - **Centralized:** Binance, Bybit, Gate, Bitget, MEXC, KuCoin, HTX, Phemex, BloFin
 - **Decentralized or hybrid:** Hyperliquid, Paradex, dYdX, Lighter, Aster, Extended, Backpack, Pacifica, Orderly
 
-**Live site: https://warfield2016.github.io/funding-rate-arbitrage/** (11 exchanges live in the browser, plus a saved scan of all 18; the other seven do not allow browser requests)
+**Live site: https://funding-rate.warfield.ai/** (11 exchanges live in the browser, plus a saved scan of all 18; the other seven do not allow browser requests)
 
 ## The idea
 
